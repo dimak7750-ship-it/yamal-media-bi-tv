@@ -621,6 +621,36 @@
   gap: 6px;
 }
 
+.ws-art-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ws-art-rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  margin-right: 6px;
+}
+
+.ws-art-rank.is-top {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 .ws-art-row {
   border: 1px solid var(--line);
   border-radius: 8px;

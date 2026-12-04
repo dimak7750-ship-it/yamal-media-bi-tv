@@ -1023,7 +1023,7 @@
         '<div class="ov-q-head"><span>Качество веб-трафика</span><span>' + (item.group === 'regional' ? 'Окружное СМИ' : 'Муниципальное СМИ') + '</span></div>' +
         '<div class="ov-q-grid">' +
           '<div class="ov-q-item" data-tip="Визиты из ЯНАО ÷ Визиты сайта × 100%"><div class="ov-q-lbl">Доля ЯНАО <span class="' + f.deltaCls(q.ynaoShareDeltaPp, 1) + '">' + f.deltaPp(q.ynaoShareDeltaPp, 1) + '</span></div><div class="ov-q-val">' + f.pct(q.ynaoSharePct, 1) + '</div><div class="ov-q-sub">пред. ' + f.pct(q.prevYnaoSharePct, 1) + ' · ' + f.exactNum(item.visitsYnao) + ' виз.</div></div>' +
-          '<div class="ov-q-item" data-tip="(Визиты сайт+Дзен − Визиты сайта) ÷ Визиты сайт+Дзен × 100%"><div class="ov-q-lbl">Завис. от Дзена <span class="' + f.deltaCls(q.dzenDependencyDeltaPp, 1) + '">' + f.deltaPp(q.dzenDependencyDeltaPp, 1) + '</span></div><div class="ov-q-val">' + f.pct(q.dzenDependencyPct, 1) + '</div><div class="ov-q-sub">пред. ' + f.pct(q.prevDzenDependencyPct, 1) + ' · гл. ' + f.dec(item.depth, 2) + '</div></div>' +
+          '<div class="ov-q-item" data-tip="(Визиты сайт+Дзен − Визиты сайта) ÷ Визиты сайт+Дзен × 100%"><div class="ov-q-lbl">Завис. от Дзена <span class="' + f.deltaCls(q.dzenDependencyDeltaPp, 1, true) + '">' + f.deltaPp(q.dzenDependencyDeltaPp, 1) + '</span></div><div class="ov-q-val">' + f.pct(q.dzenDependencyPct, 1) + '</div><div class="ov-q-sub">пред. ' + f.pct(q.prevDzenDependencyPct, 1) + ' · гл. ' + f.dec(item.depth, 2) + '</div></div>' +
           '<div class="ov-q-item" data-tip="Визиты сайта × (1 − Отказы)"><div class="ov-q-lbl">Вовлеч. визиты <span class="' + f.deltaCls(q.engagedVisitsDeltaPct, 1) + '">' + f.deltaPct(q.engagedVisitsDeltaPct, 1) + '</span></div><div class="ov-q-val">' + f.exactNum(q.engagedVisits) + '</div><div class="ov-q-sub">пред. ' + f.exactNum(q.prevEngagedVisits) + ' · отк. ' + f.pct(item.bouncePct, 2) + '</div></div>' +
         '</div>' +
       '</div>' +
@@ -1554,7 +1554,7 @@
           color,
           valText: f.pct(val, 1),
           deltaText: isNum(dPp) ? f.deltaPp(dPp, 1) : (isYnao ? f.shortNum(s.visitsYnao) + ' виз.' : ('отк. ' + f.pct(s.bouncePct, 1))),
-          deltaCls: isNum(dPp) ? f.deltaCls(dPp, 1) : 'flat',
+          deltaCls: isNum(dPp) ? f.deltaCls(dPp, 1, !isYnao) : 'flat',
           tip: f.esc(s.name) + ' · Доля ЯНАО: ' + f.pct(s.quality.ynaoSharePct, 1) + ' · Дзен: ' + f.pct(s.quality.dzenDependencyPct, 1) + ' · клик для карточки'
         };
       });

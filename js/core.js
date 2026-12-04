@@ -105,12 +105,12 @@
     return sign + Math.abs(v).toFixed(d).replace('.', ',') + ' п.п.';
   }
 
-  function deltaCls(v, digits) {
+  function deltaCls(v, digits, invert) {
     if (!isValidNum(v)) return 'na';
     const d = digits == null ? 1 : digits;
     const eps = 0.5 * Math.pow(10, -d);
     if (Object.is(v, -0) || Math.abs(v) < eps || Number(v.toFixed(d)) === 0) return 'flat';
-    return v > 0 ? 'up' : 'down';
+    return (invert ? v < 0 : v > 0) ? 'up' : 'down';
   }
 
   const fmt = {
