@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:17:04+03:00",
+  "generatedAt": "2026-12-15T15:54:39+03:00",
   "periods": {
     "month": {
       "label": "Ноябрь 2026",
@@ -2079,7 +2079,498 @@
           }
         ]
       },
-      "excelSlice": null
+      "excelSlice": {
+        "label": "07–13.12.2026",
+        "incompleteFlag": "✱ 4 окружных СМИ (муниципальные в книге не заполнены)",
+        "sourceExcel": "По сайтам 7.12-13.12.xlsx",
+        "content4": [
+          {
+            "id": "ks",
+            "name": "Красный Север",
+            "articlesCount": 108,
+            "viewsSum": 144590,
+            "viewsMedian": 272.0,
+            "viewsMean": 1338.8,
+            "byFormat": {
+              "Новость": {
+                "count": 82,
+                "views": 76991
+              },
+              "Лонгрид": {
+                "count": 26,
+                "views": 67599
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 90,
+                "views": 77608
+              },
+              "Федералка": {
+                "count": 18,
+                "views": 66982
+              }
+            },
+            "byType": {
+              "Рерайт": {
+                "count": 70,
+                "views": 74540
+              },
+              "Сбойка": {
+                "count": 13,
+                "views": 65074
+              },
+              "Эксклюзив": {
+                "count": 16,
+                "views": 3967
+              },
+              "Не ясно": {
+                "count": 9,
+                "views": 1009
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Гороскоп",
+                "count": 6,
+                "views": 63059
+              },
+              {
+                "topic": "Авиасообщение",
+                "count": 5,
+                "views": 27127
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 5,
+                "views": 8598
+              },
+              {
+                "topic": "Политика",
+                "count": 6,
+                "views": 7562
+              },
+              {
+                "topic": "Медицина",
+                "count": 6,
+                "views": 6135
+              },
+              {
+                "topic": "Артюхов",
+                "count": 12,
+                "views": 5280
+              },
+              {
+                "topic": "ЖКХ",
+                "count": 2,
+                "views": 4032
+              },
+              {
+                "topic": "Погода",
+                "count": 3,
+                "views": 2674
+              },
+              {
+                "topic": "Школы и детсады",
+                "count": 7,
+                "views": 2619
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 3,
+                "views": 2580
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 254150,
+              "allVisitors": 65755,
+              "ynaoViews": 34594,
+              "ynaoVisitors": 3604
+            }
+          },
+          {
+            "id": "sp",
+            "name": "Север-Пресс",
+            "articlesCount": 376,
+            "viewsSum": 76332,
+            "viewsMedian": 47.0,
+            "viewsMean": 203.01,
+            "byFormat": {
+              "Новость": {
+                "count": 351,
+                "views": 62843
+              },
+              "Лонгрид": {
+                "count": 25,
+                "views": 13489
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 320,
+                "views": 38739
+              },
+              "Федералка": {
+                "count": 56,
+                "views": 37593
+              }
+            },
+            "byType": {
+              "Сбойка": {
+                "count": 21,
+                "views": 36961
+              },
+              "Рерайт": {
+                "count": 334,
+                "views": 33893
+              },
+              "Эксклюзив": {
+                "count": 16,
+                "views": 4558
+              },
+              "Онлайн": {
+                "count": 1,
+                "views": 750
+              },
+              "С места событий": {
+                "count": 4,
+                "views": 170
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "БПЛА",
+                "count": 12,
+                "views": 28651
+              },
+              {
+                "topic": "Артюхов",
+                "count": 37,
+                "views": 10338
+              },
+              {
+                "topic": "Погода",
+                "count": 10,
+                "views": 5039
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 15,
+                "views": 3588
+              },
+              {
+                "topic": "Семья, люди, отношения",
+                "count": 4,
+                "views": 3566
+              },
+              {
+                "topic": "Потребрынки",
+                "count": 21,
+                "views": 3335
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 42,
+                "views": 3051
+              },
+              {
+                "topic": "Развлечения",
+                "count": 10,
+                "views": 2389
+              },
+              {
+                "topic": "Еда, рестораны, рецепты",
+                "count": 4,
+                "views": 2349
+              },
+              {
+                "topic": "Спорт",
+                "count": 22,
+                "views": 2227
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 150771,
+              "allVisitors": 35794,
+              "ynaoViews": 12975,
+              "ynaoVisitors": 2145
+            }
+          },
+          {
+            "id": "ym",
+            "name": "Ямал-Медиа",
+            "articlesCount": 911,
+            "viewsSum": 522370,
+            "viewsMedian": 0.0,
+            "viewsMean": 573.4,
+            "byFormat": {
+              "Новость": {
+                "count": 891,
+                "views": 378444
+              },
+              "Лонгрид": {
+                "count": 20,
+                "views": 143926
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 338,
+                "views": 285235
+              },
+              "Федералка": {
+                "count": 572,
+                "views": 237135
+              },
+              "Не указано": {
+                "count": 1,
+                "views": 0
+              }
+            },
+            "byType": {
+              "Не указано": {
+                "count": 570,
+                "views": 204881
+              },
+              "Рерайт": {
+                "count": 294,
+                "views": 145557
+              },
+              "Сбойка": {
+                "count": 6,
+                "views": 123706
+              },
+              "Эксклюзив": {
+                "count": 32,
+                "views": 35882
+              },
+              "С места событий": {
+                "count": 8,
+                "views": 10342
+              },
+              "Фоторепортаж": {
+                "count": 1,
+                "views": 2002
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Артюхов",
+                "count": 30,
+                "views": 104058
+              },
+              {
+                "topic": "Пожар",
+                "count": 19,
+                "views": 46655
+              },
+              {
+                "topic": "БПЛА",
+                "count": 2,
+                "views": 30145
+              },
+              {
+                "topic": "Культура, наука",
+                "count": 17,
+                "views": 18800
+              },
+              {
+                "topic": "Политика",
+                "count": 12,
+                "views": 14043
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 33,
+                "views": 12917
+              },
+              {
+                "topic": "Спорт",
+                "count": 26,
+                "views": 11791
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 12,
+                "views": 9312
+              },
+              {
+                "topic": "Развлечения",
+                "count": 22,
+                "views": 8237
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 13,
+                "views": 8172
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 570,
+              "views": 204881
+            },
+            "metrica": {
+              "allViews": 2477520,
+              "allVisitors": 106392,
+              "ynaoViews": 150117,
+              "ynaoVisitors": 3049
+            }
+          },
+          {
+            "id": "mk",
+            "name": "МК-Ямал",
+            "articlesCount": 249,
+            "viewsSum": 2137,
+            "viewsMedian": 0.0,
+            "viewsMean": 8.58,
+            "byFormat": {},
+            "byScope": {
+              "Регион": {
+                "count": 249,
+                "views": 2137
+              }
+            },
+            "byType": {
+              "Рерайт": {
+                "count": 247,
+                "views": 2061
+              },
+              "Сбойка": {
+                "count": 2,
+                "views": 76
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Артюхов",
+                "count": 27,
+                "views": 418
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 38,
+                "views": 405
+              },
+              {
+                "topic": "Пожар",
+                "count": 14,
+                "views": 240
+              },
+              {
+                "topic": "Спорт",
+                "count": 23,
+                "views": 147
+              },
+              {
+                "topic": "Культура, наука",
+                "count": 10,
+                "views": 112
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 10,
+                "views": 101
+              },
+              {
+                "topic": "ДТП",
+                "count": 5,
+                "views": 94
+              },
+              {
+                "topic": "Происшествия",
+                "count": 5,
+                "views": 88
+              },
+              {
+                "topic": "Авиасообщение",
+                "count": 10,
+                "views": 83
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 9,
+                "views": 78
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 11109,
+              "allVisitors": 4393,
+              "ynaoViews": 2883,
+              "ynaoVisitors": 903
+            }
+          }
+        ],
+        "blackout": {
+          "event": "Прямая линия губернатора ЯНАО (09.12.2026)",
+          "byMedia": [
+            {
+              "id": "ks",
+              "name": "Красный Север",
+              "articlesCount": 13,
+              "federal": {
+                "visitors": 8086,
+                "views": 48149
+              },
+              "ynao": {
+                "visitors": 2407,
+                "views": 13991
+              }
+            },
+            {
+              "id": "sp",
+              "name": "Север-Пресс",
+              "articlesCount": 52,
+              "federal": {
+                "visitors": 3273,
+                "views": 10800
+              },
+              "ynao": {
+                "visitors": 207,
+                "views": 900
+              }
+            },
+            {
+              "id": "ym",
+              "name": "Ямал-Медиа",
+              "articlesCount": 38,
+              "federal": {
+                "visitors": 2833,
+                "views": 115426
+              },
+              "ynao": {
+                "visitors": 280,
+                "views": 7774
+              }
+            },
+            {
+              "id": "mk",
+              "name": "МК-Ямал",
+              "articlesCount": 31,
+              "federal": {
+                "visitors": 452,
+                "views": 566
+              },
+              "ynao": {
+                "visitors": 81,
+                "views": 113
+              }
+            }
+          ],
+          "responseTimingUra": []
+        }
+      }
     }
   },
   "byMonth": {
@@ -9119,7 +9610,498 @@
           }
         ]
       },
-      "excelSlice": null
+      "excelSlice": {
+        "label": "07–13.12.2026",
+        "incompleteFlag": "✱ 4 окружных СМИ (муниципальные в книге не заполнены)",
+        "sourceExcel": "По сайтам 7.12-13.12.xlsx",
+        "content4": [
+          {
+            "id": "ks",
+            "name": "Красный Север",
+            "articlesCount": 108,
+            "viewsSum": 144590,
+            "viewsMedian": 272.0,
+            "viewsMean": 1338.8,
+            "byFormat": {
+              "Новость": {
+                "count": 82,
+                "views": 76991
+              },
+              "Лонгрид": {
+                "count": 26,
+                "views": 67599
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 90,
+                "views": 77608
+              },
+              "Федералка": {
+                "count": 18,
+                "views": 66982
+              }
+            },
+            "byType": {
+              "Рерайт": {
+                "count": 70,
+                "views": 74540
+              },
+              "Сбойка": {
+                "count": 13,
+                "views": 65074
+              },
+              "Эксклюзив": {
+                "count": 16,
+                "views": 3967
+              },
+              "Не ясно": {
+                "count": 9,
+                "views": 1009
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Гороскоп",
+                "count": 6,
+                "views": 63059
+              },
+              {
+                "topic": "Авиасообщение",
+                "count": 5,
+                "views": 27127
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 5,
+                "views": 8598
+              },
+              {
+                "topic": "Политика",
+                "count": 6,
+                "views": 7562
+              },
+              {
+                "topic": "Медицина",
+                "count": 6,
+                "views": 6135
+              },
+              {
+                "topic": "Артюхов",
+                "count": 12,
+                "views": 5280
+              },
+              {
+                "topic": "ЖКХ",
+                "count": 2,
+                "views": 4032
+              },
+              {
+                "topic": "Погода",
+                "count": 3,
+                "views": 2674
+              },
+              {
+                "topic": "Школы и детсады",
+                "count": 7,
+                "views": 2619
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 3,
+                "views": 2580
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 254150,
+              "allVisitors": 65755,
+              "ynaoViews": 34594,
+              "ynaoVisitors": 3604
+            }
+          },
+          {
+            "id": "sp",
+            "name": "Север-Пресс",
+            "articlesCount": 376,
+            "viewsSum": 76332,
+            "viewsMedian": 47.0,
+            "viewsMean": 203.01,
+            "byFormat": {
+              "Новость": {
+                "count": 351,
+                "views": 62843
+              },
+              "Лонгрид": {
+                "count": 25,
+                "views": 13489
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 320,
+                "views": 38739
+              },
+              "Федералка": {
+                "count": 56,
+                "views": 37593
+              }
+            },
+            "byType": {
+              "Сбойка": {
+                "count": 21,
+                "views": 36961
+              },
+              "Рерайт": {
+                "count": 334,
+                "views": 33893
+              },
+              "Эксклюзив": {
+                "count": 16,
+                "views": 4558
+              },
+              "Онлайн": {
+                "count": 1,
+                "views": 750
+              },
+              "С места событий": {
+                "count": 4,
+                "views": 170
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "БПЛА",
+                "count": 12,
+                "views": 28651
+              },
+              {
+                "topic": "Артюхов",
+                "count": 37,
+                "views": 10338
+              },
+              {
+                "topic": "Погода",
+                "count": 10,
+                "views": 5039
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 15,
+                "views": 3588
+              },
+              {
+                "topic": "Семья, люди, отношения",
+                "count": 4,
+                "views": 3566
+              },
+              {
+                "topic": "Потребрынки",
+                "count": 21,
+                "views": 3335
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 42,
+                "views": 3051
+              },
+              {
+                "topic": "Развлечения",
+                "count": 10,
+                "views": 2389
+              },
+              {
+                "topic": "Еда, рестораны, рецепты",
+                "count": 4,
+                "views": 2349
+              },
+              {
+                "topic": "Спорт",
+                "count": 22,
+                "views": 2227
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 150771,
+              "allVisitors": 35794,
+              "ynaoViews": 12975,
+              "ynaoVisitors": 2145
+            }
+          },
+          {
+            "id": "ym",
+            "name": "Ямал-Медиа",
+            "articlesCount": 911,
+            "viewsSum": 522370,
+            "viewsMedian": 0.0,
+            "viewsMean": 573.4,
+            "byFormat": {
+              "Новость": {
+                "count": 891,
+                "views": 378444
+              },
+              "Лонгрид": {
+                "count": 20,
+                "views": 143926
+              }
+            },
+            "byScope": {
+              "Регион": {
+                "count": 338,
+                "views": 285235
+              },
+              "Федералка": {
+                "count": 572,
+                "views": 237135
+              },
+              "Не указано": {
+                "count": 1,
+                "views": 0
+              }
+            },
+            "byType": {
+              "Не указано": {
+                "count": 570,
+                "views": 204881
+              },
+              "Рерайт": {
+                "count": 294,
+                "views": 145557
+              },
+              "Сбойка": {
+                "count": 6,
+                "views": 123706
+              },
+              "Эксклюзив": {
+                "count": 32,
+                "views": 35882
+              },
+              "С места событий": {
+                "count": 8,
+                "views": 10342
+              },
+              "Фоторепортаж": {
+                "count": 1,
+                "views": 2002
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Артюхов",
+                "count": 30,
+                "views": 104058
+              },
+              {
+                "topic": "Пожар",
+                "count": 19,
+                "views": 46655
+              },
+              {
+                "topic": "БПЛА",
+                "count": 2,
+                "views": 30145
+              },
+              {
+                "topic": "Культура, наука",
+                "count": 17,
+                "views": 18800
+              },
+              {
+                "topic": "Политика",
+                "count": 12,
+                "views": 14043
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 33,
+                "views": 12917
+              },
+              {
+                "topic": "Спорт",
+                "count": 26,
+                "views": 11791
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 12,
+                "views": 9312
+              },
+              {
+                "topic": "Развлечения",
+                "count": 22,
+                "views": 8237
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 13,
+                "views": 8172
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 570,
+              "views": 204881
+            },
+            "metrica": {
+              "allViews": 2477520,
+              "allVisitors": 106392,
+              "ynaoViews": 150117,
+              "ynaoVisitors": 3049
+            }
+          },
+          {
+            "id": "mk",
+            "name": "МК-Ямал",
+            "articlesCount": 249,
+            "viewsSum": 2137,
+            "viewsMedian": 0.0,
+            "viewsMean": 8.58,
+            "byFormat": {},
+            "byScope": {
+              "Регион": {
+                "count": 249,
+                "views": 2137
+              }
+            },
+            "byType": {
+              "Рерайт": {
+                "count": 247,
+                "views": 2061
+              },
+              "Сбойка": {
+                "count": 2,
+                "views": 76
+              }
+            },
+            "topTopics": [
+              {
+                "topic": "Артюхов",
+                "count": 27,
+                "views": 418
+              },
+              {
+                "topic": "Силовики, криминал",
+                "count": 38,
+                "views": 405
+              },
+              {
+                "topic": "Пожар",
+                "count": 14,
+                "views": 240
+              },
+              {
+                "topic": "Спорт",
+                "count": 23,
+                "views": 147
+              },
+              {
+                "topic": "Культура, наука",
+                "count": 10,
+                "views": 112
+              },
+              {
+                "topic": "Выплаты, пенсии, льготы",
+                "count": 10,
+                "views": 101
+              },
+              {
+                "topic": "ДТП",
+                "count": 5,
+                "views": 94
+              },
+              {
+                "topic": "Происшествия",
+                "count": 5,
+                "views": 88
+              },
+              {
+                "topic": "Авиасообщение",
+                "count": 10,
+                "views": 83
+              },
+              {
+                "topic": "Дороги, зимники, переправы",
+                "count": 9,
+                "views": 78
+              }
+            ],
+            "unspecifiedTopic": {
+              "count": 0,
+              "views": 0
+            },
+            "metrica": {
+              "allViews": 11109,
+              "allVisitors": 4393,
+              "ynaoViews": 2883,
+              "ynaoVisitors": 903
+            }
+          }
+        ],
+        "blackout": {
+          "event": "Прямая линия губернатора ЯНАО (09.12.2026)",
+          "byMedia": [
+            {
+              "id": "ks",
+              "name": "Красный Север",
+              "articlesCount": 13,
+              "federal": {
+                "visitors": 8086,
+                "views": 48149
+              },
+              "ynao": {
+                "visitors": 2407,
+                "views": 13991
+              }
+            },
+            {
+              "id": "sp",
+              "name": "Север-Пресс",
+              "articlesCount": 52,
+              "federal": {
+                "visitors": 3273,
+                "views": 10800
+              },
+              "ynao": {
+                "visitors": 207,
+                "views": 900
+              }
+            },
+            {
+              "id": "ym",
+              "name": "Ямал-Медиа",
+              "articlesCount": 38,
+              "federal": {
+                "visitors": 2833,
+                "views": 115426
+              },
+              "ynao": {
+                "visitors": 280,
+                "views": 7774
+              }
+            },
+            {
+              "id": "mk",
+              "name": "МК-Ямал",
+              "articlesCount": 31,
+              "federal": {
+                "visitors": 452,
+                "views": 566
+              },
+              "ynao": {
+                "visitors": 81,
+                "views": 113
+              }
+            }
+          ],
+          "responseTimingUra": []
+        }
+      }
     }
   }
 }
