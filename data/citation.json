@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-10T12:49:14+03:00",
-  "sourceFile": "Цитируемость_30.11-06.12.26.xlsx",
+  "generatedAt": "2026-12-15T15:16:27+03:00",
+  "sourceFile": "Цитируемость_07.12-13.12.26.xlsx",
   "perimeter": "3 окружных СМИ (Ямал-Медиа, Север-Пресс, Красный Север)",
   "perimeterIncomplete": true,
   "latestWeek": {
-    "label": "30.11-06.12.26",
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "label": "07.12-13.12.26",
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "monthlyDisclaimer": "недельный срез Медиалогии, 02–29.11",
   "weeks": [
-    {
-      "label": "09.11-15.11.26",
-      "start": "2026-11-09",
-      "end": "2026-11-15"
-    },
     {
       "label": "16.11-22.11.26",
       "start": "2026-11-16",
@@ -29,6 +24,11 @@
       "label": "30.11-06.12.26",
       "start": "2026-11-30",
       "end": "2026-12-06"
+    },
+    {
+      "label": "07.12-13.12.26",
+      "start": "2026-12-07",
+      "end": "2026-12-13"
     }
   ],
   "media": [
@@ -36,379 +36,515 @@
       "id": "ym",
       "name": "Ямал-Медиа",
       "icSeries": [
-        10.292,
         10.994,
         14.548,
-        14.105
+        14.105,
+        10.622
       ],
       "latest": {
-        "articles": 926,
-        "citations": 1741,
-        "ic": 14.105,
-        "prevIc": 14.548,
-        "icDeltaAbs": -0.443,
-        "icDeltaPct": -3.045092
+        "articles": 938,
+        "citations": 1850,
+        "ic": 10.622,
+        "prevIc": 14.105,
+        "icDeltaAbs": -3.483,
+        "icDeltaPct": -24.693371
       },
       "topByIc": [
         {
-          "title": "Можно и даже нужно: почему врачи советуют есть яйца",
-          "date": "2026-11-30",
-          "url": "https://yamal-media.ru/narrative/mozhno-i-dazhe-nuzhno-pochemu-vrachi-sovetujut-est-jajtsa",
-          "citations": 8,
-          "ic": 1.213
-        },
-        {
-          "title": "Директор арт-центра \"ГАЗ\" рассказала, чем удивит зрителей новая культурная площадка",
-          "date": "2026-12-06",
-          "url": "https://yamal-media.ru/news/direktor-art-tsentra-gaz-rasskazala-chem-udivit-zritelej-novaja-kulturnaja-ploschadka",
-          "citations": 7,
-          "ic": 0.767
-        },
-        {
-          "title": "Обессиленного кота спасли из мусорного бака в Новом Уренгое",
-          "date": "2026-12-01",
-          "url": "https://yamal-media.ru/news/obessilennogo-kota-spasli-iz-musornogo-baka-v-novom-urengoe",
-          "citations": 7,
-          "ic": 0.598
-        },
-        {
-          "title": "Президент России Путин подписал закон об увеличении МРОТ",
-          "date": "2026-11-30",
-          "url": "https://yamal-media.ru/news/prezident-rossii-putin-podpisal-zakon-ob-uvelichenii-mrot",
+          "title": "Цифровой \"Ноев ковчег\": как обычному человеку защитить свои данные",
+          "date": "2026-12-08",
+          "url": "https://yamal-media.ru/narrative/tsifrovoj-noev-kovcheg-kak-obychnomu-cheloveku-zaschitit-svoi-dannye",
           "citations": 5,
-          "ic": 0.557
+          "ic": 0.736
         },
         {
-          "title": "Эксперт рассказала, как сэкономить на новогоднем столе",
-          "date": "2026-11-03",
-          "url": "https://yamal-media.ru/news/kak-sekonomit-na-novogodnem-stole",
-          "citations": 2,
-          "ic": 0.554
-        },
-        {
-          "title": "Для диеты не подойдет: врач объяснила, когда вреден рис",
-          "date": "2026-12-04",
-          "url": "https://yamal-media.ru/narrative/dlja-diety-ne-podojdet-top-prichin-kogda-vreden-ris",
-          "citations": 1,
-          "ic": 0.551
-        },
-        {
-          "title": "На Ямале незаконно уволенному работнику выплатят 1,5 млн рублей",
-          "date": "2026-12-04",
-          "url": "https://yamal-media.ru/news/na-jamale-nezakonno-uvolennomu-rabotniku-vyplatjat-15-mln-rublej",
+          "title": "В Новом Уренгое неплательщице алиментов назначили принудительные работы",
+          "date": "2026-12-09",
+          "url": "https://yamal-media.ru/news/v-novom-urengoe-neplatelschitse-alimentov-naznachili-prinuditelnye-raboty",
           "citations": 4,
-          "ic": 0.532
+          "ic": 0.54
         },
         {
-          "title": "От грантов до маркетплейсов: как Ямал помогает местному бизнесу",
-          "date": "2026-12-04",
-          "url": "https://yamal-media.ru/news/predprinimateli-jamala-poluchili-42-mlrd-rublej-podderzhki-za-pjat-let",
+          "title": "В Губкинском ребенку выплатят 150 тысяч рублей за сломанную на тротуаре ключицу",
+          "date": "2026-12-09",
+          "url": "https://yamal-media.ru/news/v-gubkinskom-rebenku-vyplatjat-150-tysjach-rublej-za-slomannuju-kljuchitsu",
           "citations": 4,
-          "ic": 0.532
+          "ic": 0.54
         },
         {
-          "title": "Бандурко сделал шахматный ход в марафоне \"Ни дня без движения\"",
-          "date": "2026-12-04",
-          "url": "https://yamal-media.ru/news/bandurko-sdelal-shahmatnyj-hod-v-marafone-ni-dnja-bez-dvizhenija",
-          "citations": 6,
-          "ic": 0.514
+          "title": "Артюхов: на Ямале усилят контроль за бездомными и домашними собаками",
+          "date": "2026-12-09",
+          "url": "https://yamal-media.ru/news/artjuhov-na-jamale-usiljat-kontrol-za-bezdomnymi-i-domashnimi-sobakami",
+          "citations": 4,
+          "ic": 0.54
         },
         {
-          "title": "Депобр ЯНАО прокомментировал ситуацию с антисанитарией в лицее Нового Уренгоя",
-          "date": "2026-11-30",
-          "url": "https://yamal-media.ru/news/departament-obrazovanija-janao-prokommentiroval-situatsiju-s-grjazju-v-arkticheskom-litsee",
-          "citations": 7,
-          "ic": 0.472
+          "title": "Стали известны новые меры поддержки педагогов на Ямале",
+          "date": "2026-12-11",
+          "url": "https://yamal-media.ru/narrative/stali-izvestny-novye-mery-podderzhki-pedagogov-na-jamale",
+          "citations": 4,
+          "ic": 0.47
+        },
+        {
+          "title": "Генерал предложил меры контроля за выплатой в 500 тысяч участникам СВО на Ямале",
+          "date": "2026-12-10",
+          "url": "https://yamal-media.ru/news/general-predlozhil-mery-kontrolja-za-vyplatoj-v-500-tysjach-uchastnikam-svo-na-jamale",
+          "citations": 3,
+          "ic": 0.469
+        },
+        {
+          "title": "Нейросети и классика: как снять ролик по \"Морозко\" и не нарушить закон",
+          "date": "2026-12-09",
+          "url": "https://yamal-media.ru/news/nejroseti-i-klassika-kak-snjat-rolik-po-morozko-i-ne-narushit-zakon",
+          "citations": 5,
+          "ic": 0.427
+        },
+        {
+          "title": "Деликатес по цене золота: почему красная икра превратилась в роскошь",
+          "date": "2026-12-11",
+          "url": "https://yamal-media.ru/narrative/delikates-po-tsene-zolota-pochemu-krasnaja-ikra-prevratilas-v-roskosh",
+          "citations": 4,
+          "ic": 0.426
+        },
+        {
+          "title": "Киберполицейские рассказали, как распознать фейковое сообщение от босса",
+          "date": "2026-12-07",
+          "url": "https://yamal-media.ru/news/kiberpolitsejskie-rasskazali-kak-raspoznat-fejkovoe-soobschenie-ot-bossa",
+          "citations": 5,
+          "ic": 0.426
+        },
+        {
+          "title": "\"Двойка в мороз\": какие оценки нельзя ставить ученикам в день актировки",
+          "date": "2026-12-07",
+          "url": "https://yamal-media.ru/narrative/dvojka-v-moroz-kakie-otsenki-nelzja-stavit-uchenikam-v-den-aktirovki",
+          "citations": 4,
+          "ic": 0.425
         }
       ],
       "topByCitations": [
         {
-          "title": "\"Браво!\": Мацуев поблагодарил губернатора ЯНАО Артюхова за создание арт-центра \"ГАЗ\"",
-          "date": "2026-12-06",
-          "url": "https://yamal-media.ru/news/matsuev-poblagodaril-gubernatora-janao-artjuhova-za-sozdanie-art-tsentra-gaz",
-          "citations": 16,
-          "ic": 0.016
+          "title": "Детский омбудсмен Мария Львова-Белова встретилась с семьями в Салехарде",
+          "date": "2026-12-11",
+          "url": "https://yamal-media.ru/news/detskij-ombudsmen-marija-lvova-belova-vstretilas-s-semjami-v-saleharde",
+          "citations": 14,
+          "ic": 0.059
         },
         {
-          "title": "Церемонию открытия арт-центра \"ГАЗ\" в Новом Уренгое покажут в прямом эфире",
-          "date": "2026-12-01",
-          "url": "https://yamal-media.ru/news/moroshka-pokazhet-severjanam-tseremoniju-otkrytija-art-tsentra-gaz-v-novom-urengoe",
-          "citations": 15,
-          "ic": 0.108
+          "title": "Дмитрий Артюхов расскажет об итогах года и планах развития Ямала в прямом эфире",
+          "date": "2026-12-09",
+          "url": "https://yamal-media.ru/news/dmitrij-artjuhov-rasskazhet-ob-itogah-goda-i-planah-razvitija-jamala-v-prjamom-efire",
+          "citations": 14,
+          "ic": 0.023
         },
         {
-          "title": "В Новом Уренгое открыли мультимедийную выставку \"Мир сказки\"",
-          "date": "2026-12-06",
-          "url": "https://yamal-media.ru/news/v-novom-urengoe-otkryli-multimedijnuju-vystavku-mir-skazki",
-          "citations": 15,
-          "ic": 0.057
-        },
-        {
-          "title": "В Новом Уренгое 6 декабря откроют арт-центр \"Газ\": где смотреть трансляцию",
-          "date": "2026-12-06",
-          "url": "https://yamal-media.ru/news/v-novom-urengoe-6-dekabrja-otkrojut-art-tsentr-gaz-gde-smotret-transljatsiju",
-          "citations": 12,
+          "title": "В Салехарде организовали сбор помощи для погорельцев",
+          "date": "2026-12-12",
+          "url": "https://yamal-media.ru/news/v-saleharde-organizovali-sbor-pomoschi-dlja-pogoreltsev",
+          "citations": 10,
           "ic": 0.054
         },
         {
-          "title": "Для новогоднего городка в Салехарде заготавливают лед на местных озерах",
-          "date": "2026-12-05",
-          "url": "https://yamal-media.ru/news/dlja-novogodnego-gorodka-v-saleharde-zagotavlivajut-led-na-mestnyh-ozerah",
+          "title": "В Салехарде открыли обновленную площадь со стелой \"Город трудовой доблести\"",
+          "date": "2026-12-08",
+          "url": "https://yamal-media.ru/news/v-saleharde-otkryli-obnovlennyj-memorialnyj-kompleks-na-ulitse-titova",
           "citations": 10,
           "ic": 0.051
         },
         {
-          "title": "Арт-центр \"Газ\" станет площадкой для финала третьего потока обучения управленцев",
-          "date": "2026-12-02",
-          "url": "https://yamal-media.ru/news/v-janao-art-tsentr-gaz-stanet-ploschadkoj-dlja-finala-iii-potoka-obuchenija-upravlentsev",
+          "title": "Третья кадровая перестановка в силовом блоке ЯНАО: новое назначение в отделе ФСБ",
+          "date": "2026-12-08",
+          "url": "https://yamal-media.ru/news/otdel-fsb-v-janao-vozglavil-aleksandr-emeljanov",
           "citations": 9,
           "ic": 0.05
         },
         {
-          "title": "Можно и даже нужно: почему врачи советуют есть яйца",
-          "date": "2026-11-30",
-          "url": "https://yamal-media.ru/narrative/mozhno-i-dazhe-nuzhno-pochemu-vrachi-sovetujut-est-jajtsa",
-          "citations": 8,
-          "ic": 1.213
+          "title": "Юные зоозащитники Ямала попросили губернатора сохранить приюты для животных",
+          "date": "2026-12-07",
+          "url": "https://yamal-media.ru/news/junye-zoozaschitniki-jamala-poprosili-gubernatora-sohranit-prijuty-dlja-zhivotnyh",
+          "citations": 9,
+          "ic": 0.009
         },
         {
-          "title": "Телеканал \"Морошка\" начал радовать ямальцев захватывающими сюжетами",
-          "date": "2026-12-01",
-          "url": "https://yamal-media.ru/news/telekanal-moroshka-nachal-radovat-jamaltsev-zahvatyvajuschimi-sjuzhetami",
-          "citations": 8,
-          "ic": 0.05
+          "title": "Ямал-2030: как регион привлекает инвестиции и человеческий капитал",
+          "date": "2026-12-08",
+          "url": "https://yamal-media.ru/narrative/jamal-2030-kak-region-privlekaet-investitsii-i-chelovecheskij-kapital",
+          "citations": 9,
+          "ic": 0.009
         },
         {
-          "title": "Денис Мацуев назвал огромным счастьем предстоящие концерты в арт-центре \"ГАЗ\"",
-          "date": "2026-12-03",
-          "url": "https://yamal-media.ru/news/denis-matsuev-rasskazal-o-predvkushenii-kontsertov-v-novom-art-tsentre-gaz",
-          "citations": 8,
-          "ic": 0.048
+          "title": "В Салехарде Ямал Ири поздравил юных горожан с приближающимся Новым годом",
+          "date": "2026-12-12",
+          "url": "https://yamal-media.ru/news/v-saleharde-jamal-iri-pozdravil-junyh-gorozhan-s-priblizhajuschimsja-novym-godom",
+          "citations": 9,
+          "ic": 0.009
         },
         {
-          "title": "Директор арт-центра \"ГАЗ\" рассказала, чем удивит зрителей новая культурная площадка",
-          "date": "2026-12-06",
-          "url": "https://yamal-media.ru/news/direktor-art-tsentra-gaz-rasskazala-chem-udivit-zritelej-novaja-kulturnaja-ploschadka",
-          "citations": 7,
-          "ic": 0.767
+          "title": "Пять районов Ямала празднуют день образования вместе с округом",
+          "date": "2026-12-10",
+          "url": "https://yamal-media.ru/news/pjat-rajonov-jamala-prazdnujut-den-obrazovanija-vmeste-s-okrugom",
+          "citations": 8,
+          "ic": 0.16
+        },
+        {
+          "title": "Бесплатный проезд на общественном транспорте для волонтеров ввели в Шурышкарском районе",
+          "date": "2026-12-08",
+          "url": "https://yamal-media.ru/news/volontery-shuryshkarskogo-rajona-smogut-ezdit-na-avtobusah-besplatno",
+          "citations": 8,
+          "ic": 0.06
         }
       ],
       "topCitingMedia": [
         {
-          "title": "Сколько яиц можно съедать каждый день",
-          "date": "2026-11-30",
-          "media": "Абzац (absatz.media)",
-          "url": "https://absatz.media/news/194772-dietolog-nazvala-bezopasnoe-kolichestvo-yaic-dlya-ezhednevnogo-raciona",
-          "city": "Москва",
-          "ic": 0.56
-        },
-        {
-          "title": "Как обессиленного кота достали со дна мусорки в ЯНАО",
-          "date": "2026-12-02",
-          "media": "Абzац (absatz.media)",
-          "url": "https://absatz.media/news/195098-prohozhij-spas-kota-vybroshennogo-v-musornyj-bak-v-yanao",
-          "city": "Москва",
-          "ic": 0.552
-        },
-        {
-          "title": "Кому нельзя есть плов",
-          "date": "2026-12-04",
-          "media": "Абzац (absatz.media)",
-          "url": "https://absatz.media/news/195564-plov-okazalsya-opasen-pri-odnom-iz-samyh-rasprostranennyh-v-mire-zabolevanij",
-          "city": "Москва",
-          "ic": 0.551
-        },
-        {
-          "title": "В Госдуме призвали остановить рост цен перед Новым годом",
-          "date": "2026-12-02",
-          "media": "Ura.ru (ura.news)",
-          "url": "https://ura.news/news/1053149405",
-          "city": "Екатеринбург",
-          "ic": 0.553
-        },
-        {
-          "title": "Никто из москвичей не получит меньше 43 тысяч рублей в месяц",
-          "date": "2026-12-02",
-          "media": "Ura.ru (ura.news)",
-          "url": "https://ura.news/news/1053149425",
-          "city": "Екатеринбург",
-          "ic": 0.553
-        },
-        {
-          "title": "Стало известно, как власти ЯНАО поддерживают местных предпринимателей",
-          "date": "2026-12-04",
+          "title": "Жительницу ЯНАО осудили за уклонение от алиментов на четверых детей",
+          "date": "2026-12-09",
           "media": "NEWS.ru",
-          "url": "https://news.ru/regions/stalo-izvestno-kak-vlasti-yanao-podderzhivayut-mestnyh-predprinimatelej",
+          "url": "https://news.ru/regions/zhitelnicu-yanao-osudili-za-uklonenie-ot-alimentov-na-chetveryh-detej",
           "city": "Москва",
-          "ic": 0.529
+          "ic": 0.537
         },
         {
-          "title": "Незаконно уволенному ямальцу выплатят 1,5 млн рублей благодаря прокуратуре",
-          "date": "2026-12-04",
+          "title": "Прокуратура ЯНАО добилась компенсации для ребенка за травму после падения",
+          "date": "2026-12-09",
           "media": "NEWS.ru",
-          "url": "https://news.ru/regions/nezakonno-uvolennomu-yamalcu-vyplatyat-1-5-mln-rublej-blagodarya-prokurature",
+          "url": "https://news.ru/regions/prokuratura-yanao-dobilas-kompensacii-dlya-rebenka-za-travmu-posle-padeniya",
           "city": "Москва",
-          "ic": 0.529
+          "ic": 0.537
         },
         {
-          "title": "Путин наградил известную шахматистку орденом Дружбы",
-          "date": "2026-12-04",
-          "media": "Московский Комсомолец (mk.ru)",
-          "url": "https://www.mk.ru/sport/2026/12/04/putin-nagradil-izvestnuyu-shakhmatistku-ordenom-druzhby.html",
+          "title": "Раскрыта судьба приютов для собак на Ямале",
+          "date": "2026-12-10",
+          "media": "NEWS.ru",
+          "url": "https://news.ru/regions/raskryta-sudba-priyutov-dlya-sobak-na-yamale",
           "city": "Москва",
-          "ic": 0.486
+          "ic": 0.537
         },
         {
-          "title": "Экскурсии к моржам для школьников: эксперты назвали условия безопасных туров на Север России",
-          "date": "2026-12-03",
+          "title": "Стала известна судьба приютов для бездомных собак на Ямале",
+          "date": "2026-12-10",
+          "media": "Радио 1 (radio1.ru)",
+          "url": "https://radio1.ru/news/obschestvo/stala-izvestna-sudba-priyutov-dlya-bezdomnih-sobak-na-yamale/",
+          "city": "Красногорск",
+          "ic": 0.382
+        },
+        {
+          "title": "МВД назвало четыре признака фейкового сообщения от \"начальника\"",
+          "date": "2026-12-07",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/ekskursii-k-morzham-dlja-shkolnikov-eksperty-nazvali-uslovija-bezopasnyh-turov-na-sever-rossii/",
+          "url": "https://mosregtoday.ru/news/soc/mvd-nazvalo-chetyre-priznaka-fejkovogo-soobschenija-ot-nachalnika/",
           "city": "Химки",
-          "ic": 0.421
+          "ic": 0.422
         },
         {
-          "title": "Стенограмма Макрона и Бернема: Минобороны РФ и эксперты оценили угрозы в адрес России",
-          "date": "2026-12-03",
+          "title": "Сварщики обгоняют айтишников: какие профессии принесут большие деньги в 2027 году",
+          "date": "2026-12-09",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/power/stenogramma-makrona-i-bernema-minoborony-rf-i-eksperty-otsenili-ugrozy-v-adres-rossii/",
-          "city": "Химки",
-          "ic": 0.421
-        },
-        {
-          "title": "Выпил кофе и уснул: врачи объяснили парадокс бодрящего напитка",
-          "date": "2026-12-02",
-          "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/vypil-kofe-i-usnul-vrachi-objasnili-paradoks-bodrjaschego-napitka/",
+          "url": "https://mosregtoday.ru/news/soc/svarschiki-obgonjajut-ajtishnikov-kakie-professii-prinesut-bolshie-dengi-v-2027-godu/",
           "city": "Химки",
           "ic": 0.423
         },
         {
-          "title": "Молитвы в скорби и чудеса исцеления: о чем верующим просить иконы Божией Матери 2 декабря",
-          "date": "2026-12-01",
+          "title": "Нейросеть против авторского права: как законно оживить героев \"Морозко\" и Гоголя",
+          "date": "2026-12-09",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/molitvy-v-skorbi-i-chudesa-istselenija-o-chem-verujuschim-prosit-ikony-bozhiej-materi-2-dekabrja/",
+          "url": "https://mosregtoday.ru/news/culture/nejroset-protiv-avtorskogo-prava-kak-zakonno-ozhivit-geroev-morozko-i-gogolja/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.423
         },
         {
-          "title": "Не только мороз и вахты: названы 8 главных мифов о жизни на Ямале",
-          "date": "2026-12-01",
+          "title": "Суд встал на сторону ТНТ в споре за пародию на \"Ивана Васильевича\"",
+          "date": "2026-12-09",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/ne-tolko-moroz-i-vahty-nazvany-8-glavnyh-mifov-o-zhizni-na-jamale/",
+          "url": "https://mosregtoday.ru/news/soc/sud-vstal-na-storonu-tnt-v-spore-za-parodiju-na-ivana-vasilevicha/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.423
         },
         {
-          "title": "Не дольше трех дней: какие продукты из холодильника опасно есть - совет диетолога",
-          "date": "2026-12-01",
+          "title": "Двойка в мороз: педагог разобрал законность оценок школьникам в дни актировки",
+          "date": "2026-12-07",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/ne-dolshe-treh-dnej-kakie-produkty-iz-holodilnika-opasno-est-sovet-dietologa/",
+          "url": "https://mosregtoday.ru/news/obrazovanie/dvojka-v-moroz-pedagog-razobral-zakonnost-otsenok-shkolnikam-v-dni-aktirovki/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.422
         },
         {
-          "title": "Оливье живет недолго: россиянам назвали главные ошибки в хранении продуктов",
-          "date": "2026-11-30",
+          "title": "Россиянам посоветовали собрать личный \"цифровой ковчег\" на фоне роста ИИ-атак",
+          "date": "2026-12-08",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/olive-zhivet-nedolgo-rossijanam-nazvali-glavnye-oshibki-v-hranenii-produktov/",
+          "url": "https://mosregtoday.ru/news/soc/rossijanam-posovetovali-sobrat-lichnyj-tsifrovoj-kovcheg-na-fone-rosta-ii-atak/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.423
         },
         {
-          "title": "В депобре ЯНАО отреагировали на жалобы об антисанитарии в лицее",
-          "date": "2026-11-30",
+          "title": "На Ямале предложили утвердить список разрешенных трат для новой выплаты бойцам СВО",
+          "date": "2026-12-10",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/v-depobre-janao-otreagirovali-na-zhaloby-ob-antisanitarii-v-litsee/",
+          "url": "https://mosregtoday.ru/news/soc/na-jamale-predlozhili-utverdit-spisok-razreshennyh-trat-dlja-novoj-vyplaty-bojtsam-svo/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.423
         },
         {
-          "title": "Враг номер один оказался полезным: диетолог объяснила, почему яиц не стоит бояться",
-          "date": "2026-11-30",
+          "title": "Педагогам помогут с оплатой съемного жилья: кому доступна мера поддержки",
+          "date": "2026-12-11",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/vrag-nomer-odin-okazalsja-poleznym-dietolog-objasnila-pochemu-jaits-ne-stoit-bojatsja/",
+          "url": "https://mosregtoday.ru/news/soc/pedagogam-pomogut-s-oplatoj-semnogo-zhilja-komu-dostupna-mera-podderzhki/",
           "city": "Химки",
-          "ic": 0.426
+          "ic": 0.423
         },
         {
-          "title": "Путин наградил ямальскую шахматистку Горячкину орденом Дружбы",
-          "date": "2026-12-04",
+          "title": "В России объяснили рост цен на красную икру и дали советы по ее хранению",
+          "date": "2026-12-11",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/culture/putin-nagradil-jamalskuju-shahmatistku-gorjachkinu-ordenom-druzhby/",
+          "url": "https://mosregtoday.ru/news/soc/v-rossii-objasnili-rost-tsen-na-krasnuju-ikru-i-dali-sovety-po-ee-hraneniju/",
           "city": "Химки",
-          "ic": 0.42
+          "ic": 0.423
         },
         {
-          "title": "Украденные минуты: нехватка витамина D лишает нас почти получаса сна каждую ночь",
-          "date": "2026-12-04",
+          "title": "Политолог разобрал мифы и главные заслуги Конституции России",
+          "date": "2026-12-11",
           "media": "Подмосковье сегодня (mosregtoday.ru)",
-          "url": "https://mosregtoday.ru/news/soc/ukradennye-minuty-nehvatka-vitamina-d-lishaet-nas-pochti-poluchasa-sna-kazhduju-noch/",
+          "url": "https://mosregtoday.ru/news/soc/politolog-razobral-mify-i-glavnye-zaslugi-konstitutsii-rossii/",
           "city": "Химки",
-          "ic": 0.42
+          "ic": 0.423
         },
         {
-          "title": "Артюхов открыл арт-центр в Новом Уренгое за 27,6 млрд рублей",
-          "date": "2026-12-06",
-          "media": "Царьград (tsargrad.tv)",
-          "url": "https://tsargrad.tv/novost/artjuhov-otkryl-art-centr-v-novom-urengoe-za-276-mlrd-rublej_1987825",
-          "city": "Москва",
-          "ic": 0.378
-        },
-        {
-          "title": "Артюхов открыл арт-центр в Новом Уренгое за 27,6 млрд рублей",
-          "date": "2026-12-06",
-          "media": "Ридус (ridus.ru)",
-          "url": "https://www.ridus.ru/artyuhov-otkryl-art-centr-v-novom-urengoe-za-276-mlrd-rublej-1007907.html",
-          "city": "Москва",
-          "ic": 0.336
-        },
-        {
-          "title": "Путин подписал закон об увеличении МРОТ в России в 2027 году",
-          "date": "2026-12-02",
-          "media": "Ридус (ridus.ru)",
-          "url": "https://www.ridus.ru/putin-podpisal-zakon-ob-uvelichenii-mrot-v-rossii-v-2027-godu-1004397.html",
-          "city": "Москва",
-          "ic": 0.348
-        },
-        {
-          "title": "Будущих приемных родителей пригласили на обучение в ЯНАО",
-          "date": "2026-11-30",
+          "title": "Губернатор ЯНАО рассказал, каким станет регион к 2030 году",
+          "date": "2026-12-08",
           "media": "ИА Европейско-Азиатские новости (ЕАН)",
-          "url": "https://eanews.ru/rossiya/20261130134830/buduschih-priemnyh-roditeley-priglasili-na-obuchenie-v-yanao",
+          "url": "https://eanews.ru/rossiya/20261208151450/gubernator-yanao-rasskazal-kakim-stanet-region-k-2030-godu",
           "city": "Екатеринбург",
-          "ic": 0.304
+          "ic": 0.3
         },
         {
-          "title": "В Госдуме рассказали, как снизить расходы на коммунальные услуги",
-          "date": "2026-12-04",
+          "title": "В ЯНАО бывшего руководителя ТСЖ обвиняют в многомиллионном хищении",
+          "date": "2026-12-07",
           "media": "ИА Европейско-Азиатские новости (ЕАН)",
-          "url": "https://eanews.ru/rossiya/20261204134238/v-gosdume-rasskazali-kak-snizit-rashody-na-kommunalnye-uslugi",
+          "url": "https://eanews.ru/rossiya/20261207171652/v-yanao-byvshego-rukovoditelya-tszh-obvinyayut-v-mnogomillionnom-hischenii",
           "city": "Екатеринбург",
-          "ic": 0.296
+          "ic": 0.299
         },
         {
-          "title": "Диетолог объяснила, почему нельзя есть яйца с майонезом каждый день",
-          "date": "2026-11-30",
+          "title": "Хакер с ИИ заменяет пятерых мошенников: что это значит для обычного человека",
+          "date": "2026-12-08",
+          "media": "RuNews24 (runews24.ru)",
+          "url": "https://runews24.ru/society/08/12/2026/xaker-s-ii-zamenyaet-pyateryix-moshennikov-chto-eto-znachit-dlya-obyichnogo-cheloveka",
+          "city": "Москва",
+          "ic": 0.31
+        },
+        {
+          "title": "Петербургские скульпторы создают ледяную Огненную Козу в Салехарде",
+          "date": "2026-12-08",
           "media": "ОТВ # Екатеринбург",
-          "url": "https://obltv.ru/news/dietolog-obyasnila-pochemu-nelzya-est-yajca-s-majonezom-kazhdyj-den-36181",
+          "url": "https://obltv.ru/news/peterburgskie-skulptory-sozdayut-ledyanuyu-ognennuyu-kozu-v-saleharde-36377",
           "city": "Екатеринбург",
-          "ic": 0.222
+          "ic": 0.226
         },
         {
-          "title": "Стихийную горку в Новом Уренгое закрыли после травм у трех детей",
-          "date": "2026-12-01",
-          "media": "Вслух.ru (vsluh.ru)",
-          "url": "https://vsluh.ru/novosti/proisshestviya/stikhiynuyu-gorku-v-novom-urengoe-zakryli-posle-travm-u-trekh-detey_432261/",
-          "city": "Тюмень",
-          "ic": 0.15
+          "title": "В Новом Уренгое стартовали всероссийские гонки на снегоходах",
+          "date": "2026-12-12",
+          "media": "ОТВ # Екатеринбург",
+          "url": "https://obltv.ru/news/v-novom-urengoe-startovali-vserossijskie-gonki-na-snegohodah-36472",
+          "city": "Екатеринбург",
+          "ic": 0.231
         },
         {
-          "title": "Ради спасения парализованной женщины полицейские влезли в дом через окно",
-          "date": "2026-12-03",
+          "title": "Ямал 100: как округ планирует развиваться в ближайшие пять лет, опираясь на предложения жителей",
+          "date": "2026-12-10",
           "media": "Вслух.ru (vsluh.ru)",
-          "url": "https://vsluh.ru/novosti/proisshestviya/radi-spaseniya-paralizovannoy-zhenshchiny-politseyskie-vlezli-v-dom-cherez-okno_432324/",
+          "url": "https://vsluh.ru/novosti/politika/yamal-100-kak-okrug-planiruet-razvivatsya-v-blizhayshie-pyat-let-opirayas-na-predlozheniya-zhiteley_432526/",
           "city": "Тюмень",
-          "ic": 0.152
+          "ic": 0.153
+        },
+        {
+          "title": "Дмитрий Артюхов в преддверии дня рождения округа опубликовал статью о перспективах Ямала до 2030 года",
+          "date": "2026-12-08",
+          "media": "Вслух.ru (vsluh.ru)",
+          "url": "https://vsluh.ru/novosti/politika/dmitriy-artyukhov-v-preddverii-dnya-rozhdeniya-okruga-opublikoval-statyu-o-perspektivakh-yamala-do-2_432440/",
+          "city": "Тюмень",
+          "ic": 0.154
+        },
+        {
+          "title": "Площадь Трудовой Доблести открылась после реконструкции в Салехарде",
+          "date": "2026-12-08",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/08/ploshhad-trudovoy-doblesti-otkrylas-posle-rekonstrukcii-v-salekharde.html",
+          "city": "Салехард",
+          "ic": 0.042
+        },
+        {
+          "title": "Александр Емельянов возглавил отдел ФСБ в ЯНАО",
+          "date": "2026-12-08",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/politics/2026/12/08/aleksandr-emelyanov-vozglavil-otdel-fsb-v-yanao.html",
+          "city": "Салехард",
+          "ic": 0.042
+        },
+        {
+          "title": "Ямальцы задали 850 вопросов к прямой линии губернатора: названы основные темы",
+          "date": "2026-12-09",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/09/yamalcy-zadali-850-voprosov-k-pryamoy-linii-gubernatora-nazvany-osnovnye-temy.html",
+          "city": "Салехард",
+          "ic": 0.044
+        },
+        {
+          "title": "Госавтоинспекция ЯНАО назвала две трассы, где водители могут встретить оленей",
+          "date": "2026-12-09",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/09/gosavtoinspekciya-yanao-nazvala-dve-trassy-gde-voditeli-mogut-vstretit-oleney.html",
+          "city": "Салехард",
+          "ic": 0.044
+        },
+        {
+          "title": "Волонтеры Шурышкарского района получили право на бесплатный проезд в автобусах",
+          "date": "2026-12-09",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/09/volontery-shuryshkarskogo-rayona-poluchili-pravo-na-besplatnyy-proezd-v-avtobusakh.html",
+          "city": "Салехард",
+          "ic": 0.044
+        },
+        {
+          "title": "Андрей Швецов стал заслуженным журналистом Ямала в свой день рождения",
+          "date": "2026-12-07",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/07/andrey-shvecov-stal-zasluzhennym-zhurnalistom-yamala-v-svoy-den-rozhdeniya.html",
+          "city": "Салехард",
+          "ic": 0.042
+        },
+        {
+          "title": "Очень хорошая мотивация: Герой России Липовой - о новой выплате для бойцов СВО в ЯНАО",
+          "date": "2026-12-10",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/10/ochen-khoroshaya-motivaciya-geroy-rossii-lipovoy-o-novoy-vyplate-dlya-boycov-svo-v-yanao.html",
+          "city": "Салехард",
+          "ic": 0.045
+        },
+        {
+          "title": "Ямал вводит новую выплату на аренду жилья для учителей",
+          "date": "2026-12-09",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/09/yamal-vvodit-novuyu-vyplatu-na-arendu-zhilya-dlya-uchiteley.html",
+          "city": "Салехард",
+          "ic": 0.044
+        },
+        {
+          "title": "Эксперт назвал реалистичными дорожные планы в ЯНАО до 2035 года",
+          "date": "2026-12-11",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/11/ekspert-nazval-realistichnymi-dorozhnye-plany-v-yanao-do-2035-goda.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Ямал Ири зажег огни на главной новогодней елке в Лабытнанги",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/13/yamal-iri-zazheg-ogni-na-glavnoy-novogodney-elke-v-labytnangi.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Центральная аллея Ноябрьска превратилась в интерактивную зимнюю выставку",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/13/centralnaya-alleya-noyabrska-prevratilas-v-interaktivnuyu-zimnyuyu-vystavku.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Подготовка купели к Крещению началась на реке Седэяха в Новом Уренгое",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/13/podgotovka-kupeli-k-kreshheniyu-nachalas-na-reke-sedeyakha-v-novom-urengoe.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Елки в стиле СССР возвращают ямальцам детское ощущение праздника",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/13/elki-v-stile-sssr-vozvrashhayut-yamalcam-detskoe-oshhushhenie-prazdnika.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Жители Ноябрьска пожаловались на кидающих снежки подростков",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/13/zhiteli-noyabrska-pozhalovalis-na-kidayushhikh-snezhki-podrostkov.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Волейболисты ямальского \"Факела\" сыграют в гостях с МГТУ",
+          "date": "2026-12-13",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/sport/2026/12/13/voleybolisty-yamalskogo-fakela-sygrayut-v-gostyakh-s-mgtu.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Модернизация лицея в Салехарде завершена на 65%",
+          "date": "2026-12-11",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/11/modernizaciya-liceya-v-salekharde-zavershena-na-65.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Салехардцы начали сбор помощи для погорельцев с улицы Зои Космодемьянской",
+          "date": "2026-12-12",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/12/salekhardcy-nachali-sbor-pomoshhi-dlya-pogorelcev-s-ulicy-zoi-kosmodemyanskoy.html",
+          "city": "Салехард",
+          "ic": 0.045
+        },
+        {
+          "title": "Федеральный детский омбудсмен Мария Львова-Белова прилетела в Салехард",
+          "date": "2026-12-11",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/11/federalnyy-detskiy-ombudsmen-mariya-lvova-belova-priletela-v-salekhard.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Салехардец заблудился в лесу в 30-градусный мороз",
+          "date": "2026-12-11",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/incident/2026/12/11/salekhardec-zabludilsya-v-lesu-v-30-gradusnyy-moroz.html",
+          "city": "Салехард",
+          "ic": 0.046
+        },
+        {
+          "title": "Компенсацию аренды жилья для учителей распространят на весь Ямал",
+          "date": "2026-12-12",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/social/2026/12/12/kompensaciyu-arendy-zhilya-dlya-uchiteley-rasprostranyat-na-ves-yamal.html",
+          "city": "Салехард",
+          "ic": 0.045
+        },
+        {
+          "title": "Пожарные больше 13 часов тушили жилой дом в Салехарде",
+          "date": "2026-12-12",
+          "media": "Московский Комсомолец (mk-yamal.ru)",
+          "url": "https://www.mk-yamal.ru/photo/gallery/70583-1384868.html",
+          "city": "Салехард",
+          "ic": 0.045
+        },
+        {
+          "title": "Яркий старт декабрьского этапа \"Спортивного полюса\"",
+          "date": "2026-12-09",
+          "media": "ХК Авангард (hawk.ru)",
+          "url": "https://hawk.ru/news/61123/",
+          "city": "Омск",
+          "ic": 0.029
+        },
+        {
+          "title": "В ожидании старта: съемочная группа ОТВ готовится к прямой линии с президентом РФ",
+          "date": "2026-12-10",
+          "media": "ОТВ-Прим (otvprim.tv)",
+          "url": "https://otvprim.tv/news/ofitsialno/v_ozhidanii_starta_syemochnaya_gruppa_otv_gotovitsya_k_pryamoy_linii_s_prezidentom_rf/",
+          "city": "Владивосток",
+          "ic": 0.033
         }
       ]
     },
@@ -416,307 +552,331 @@
       "id": "sp",
       "name": "Север-Пресс",
       "icSeries": [
-        10.299,
         10.754,
         8.318,
-        6.265
+        6.265,
+        8.736
       ],
       "latest": {
-        "articles": 370,
-        "citations": 827,
-        "ic": 6.265,
-        "prevIc": 8.318,
-        "icDeltaAbs": -2.053,
-        "icDeltaPct": -24.681414
+        "articles": 390,
+        "citations": 785,
+        "ic": 8.736,
+        "prevIc": 6.265,
+        "icDeltaAbs": 2.471,
+        "icDeltaPct": 39.441341
       },
       "topByIc": [
         {
-          "title": "Все будет нормально: метеорологи дали прогноз погоды на декабрь на Ямале",
-          "date": "2026-12-03",
-          "url": "https://sever-press.ru/news/pogoda/vse-budet-normalno-meteorologi-dali-prognoz-pogody-na-dekabr-na-jamale/",
-          "citations": 9,
-          "ic": 1.097
+          "title": "Следователи в Новом Уренгое просят опознать мужчину, умершего 30 лет назад",
+          "date": "2026-12-09",
+          "url": "https://sever-press.ru/news/proisshestviya/sledovateli-v-novom-urengoe-prosjat-opoznat-muzhchinu-umershego-30-let-nazad/",
+          "citations": 18,
+          "ic": 1.499
         },
         {
-          "title": "Колючая инфляция: сколько стоит живая новогодняя елка на Ямале",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/narrative/ekologiya/koljuchaja-infljatsija-skolko-stoit-zhivaja-novogodnjaja-elka-na-jamale/",
+          "title": "Детский омбудсмен РФ ознакомилась с делами всех детей из учреждений на Ямале",
+          "date": "2026-12-11",
+          "url": "https://sever-press.ru/news/obschestvo/detskij-ombudsmen-rf-oznakomilas-s-delami-vseh-detej-iz-uchrezhdenij-na-jamale/",
           "citations": 3,
-          "ic": 0.444
+          "ic": 0.771
         },
         {
-          "title": "Первый на Ямале: мороз проверит, нужны ли округу электробусы",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/narrative/transport/pervyj-na-jamale-kak-v-saleharde-proverjajut-morozami-elektrobus/",
+          "title": "На Ямале вырастут жилищные выплаты для молодых семей из числа КМНС",
+          "date": "2026-12-09",
+          "url": "https://sever-press.ru/news/kmns/na-jamale-v-tri-raza-vyrastut-zhilischnye-vyplaty-dlja-korennyh-severjan/",
+          "citations": 3,
+          "ic": 0.765
+        },
+        {
+          "title": "\"Вторичка\" в ЯНАО: где жилье дорожает, а где можно выиграть на снижении цен",
+          "date": "2026-12-10",
+          "url": "https://sever-press.ru/narrative/zhilye/vtorichka-v-janao-gde-zhile-dorozhaet-a-gde-mozhno-vyigrat-na-snizhenii-tsen/",
+          "citations": 9,
+          "ic": 0.744
+        },
+        {
+          "title": "Где встретить Новый год на Ямале: 10 идей для незабываемого праздника",
+          "date": "2026-12-07",
+          "url": "https://sever-press.ru/narrative/obschestvo/gde-vstretit-novyj-god-na-jamale-10-idej-dlja-nezabyvaemogo-prazdnika/",
+          "citations": 7,
+          "ic": 0.705
+        },
+        {
+          "title": "Цех сырков потребует треть всего молока Тюменской области",
+          "date": "2026-12-12",
+          "url": "https://sever-press.ru/news/obschestvo/tseh-syrkov-potrebuet-tret-vsego-moloka-tjumenskoj-oblasti/",
+          "citations": 4,
+          "ic": 0.547
+        },
+        {
+          "title": "Свидание опаснее перестрелки: почему любовь в GTA VI так не понравилась мужчинам-геймерам",
+          "date": "2026-12-08",
+          "url": "https://sever-press.ru/narrative/obschestvo/svidanie-opasnee-perestrelki-pochemu-ljubov-v-gta-vi-tak-ne-ponravilas-muzhchinam-gejmeram/",
           "citations": 2,
-          "ic": 0.443
+          "ic": 0.409
         },
         {
-          "title": "Ямальские мамы просят сделать подтяжку груди бесплатной",
-          "date": "2026-12-02",
-          "url": "https://sever-press.ru/narrative/zdorove/jamalskie-mamy-prosjat-sdelat-podtjazhku-grudi-besplatnoj/",
+          "title": "\"Голубиная столовая\" у магазина: почему люди игнорируют запреты и чем это грозит",
+          "date": "2026-12-07",
+          "url": "https://sever-press.ru/narrative/obschestvo/golubinaja-stolovaja-u-magazina-pochemu-ljudi-ignorirujut-zaprety-i-chem-eto-grozit/",
+          "citations": 3,
+          "ic": 0.408
+        },
+        {
+          "title": "Госпожа селедка: три способа разделать рыбу, чтобы приготовить самые трендовые закуски",
+          "date": "2026-12-10",
+          "url": "https://sever-press.ru/narrative/obschestvo/gospozha-seledka-tri-sposoba-razdelat-rybu-chtoby-prigotovit-samye-trendovye-zakuski/",
           "citations": 2,
-          "ic": 0.439
+          "ic": 0.402
         },
         {
-          "title": "Врачам обещают 300 тысяч, а отделочникам без опыта - 130: обзор самых высокооплачиваемых вакансий на Ямале",
-          "date": "2026-12-02",
-          "url": "https://sever-press.ru/narrative/ekonomika/vracham-obeschajut-300-tysjach-a-otdelochnikam-bez-opyta-130-obzor-samyh-vysokooplachivaemyh-vakansij-na-jamale/",
-          "citations": 1,
-          "ic": 0.438
-        },
-        {
-          "title": "Салют - не повод будить весь район: как на Ямале готовятся к новогодним праздникам",
-          "date": "2026-12-04",
-          "url": "https://sever-press.ru/narrative/obschestvo/saljut-ne-povod-budit-ves-rajon-kak-na-jamale-gotovjatsja-k-novogodnim-prazdnikam/",
-          "citations": 1,
-          "ic": 0.417
-        },
-        {
-          "title": "Стоматологи Нового Уренгоя спасли зубы ребенку после падения с самоката",
-          "date": "2026-12-02",
-          "url": "https://sever-press.ru/news/zdorove/stomatologi-novogo-urengoja-spasli-zuby-rebenku-posle-padenija-s-samokata/",
-          "citations": 6,
-          "ic": 0.324
-        },
-        {
-          "title": "Под Ноябрьском инспекторы вытащили застрявший в кювете автобус",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/proisshestviya/pod-nojabrskom-inspektory-vytaschili-zastrjavshij-v-kjuvete-avtobus/",
-          "citations": 5,
-          "ic": 0.298
-        },
-        {
-          "title": "В Ноябрьске полиция пресекла сбыт килограмма наркотиков",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/kriminal/v-nojabrske-politsija-presekla-sbyt-kilogramma-narkotikov/",
-          "citations": 2,
-          "ic": 0.295
-        },
-        {
-          "title": "\"С таким мы не сталкивались\": какие вызовы стоят перед человеком в эпоху ИИ",
-          "date": "2026-12-05",
-          "url": "https://sever-press.ru/news/religiya/s-takim-my-ne-stalkivalis-kakie-vyzovy-stojat-pered-chelovekom-v-epohu-ii/",
-          "citations": 13,
-          "ic": 0.2
+          "title": "Ямал возглавил Урал по зарплатным предложениям",
+          "date": "2026-12-11",
+          "url": "https://sever-press.ru/news/ekonomika/jamal-vozglavil-ural-po-zarplatnym-predlozhenijam/",
+          "citations": 8,
+          "ic": 0.4
         }
       ],
       "topByCitations": [
         {
-          "title": "\"С таким мы не сталкивались\": какие вызовы стоят перед человеком в эпоху ИИ",
-          "date": "2026-12-05",
-          "url": "https://sever-press.ru/news/religiya/s-takim-my-ne-stalkivalis-kakie-vyzovy-stojat-pered-chelovekom-v-epohu-ii/",
-          "citations": 13,
-          "ic": 0.2
+          "title": "Следователи в Новом Уренгое просят опознать мужчину, умершего 30 лет назад",
+          "date": "2026-12-09",
+          "url": "https://sever-press.ru/news/proisshestviya/sledovateli-v-novom-urengoe-prosjat-opoznat-muzhchinu-umershego-30-let-nazad/",
+          "citations": 18,
+          "ic": 1.499
         },
         {
-          "title": "Все будет нормально: метеорологи дали прогноз погоды на декабрь на Ямале",
-          "date": "2026-12-03",
-          "url": "https://sever-press.ru/news/pogoda/vse-budet-normalno-meteorologi-dali-prognoz-pogody-na-dekabr-na-jamale/",
+          "title": "\"Вторичка\" в ЯНАО: где жилье дорожает, а где можно выиграть на снижении цен",
+          "date": "2026-12-10",
+          "url": "https://sever-press.ru/narrative/zhilye/vtorichka-v-janao-gde-zhile-dorozhaet-a-gde-mozhno-vyigrat-na-snizhenii-tsen/",
           "citations": 9,
-          "ic": 1.097
+          "ic": 0.744
         },
         {
-          "title": "Биометрия и самозапрет на продажу: ямальцам рассказали, как защитить сделки с недвижимостью",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/narrative/zhilye/biometrija-i-samozapret-na-prodazhu-jamaltsam-rasskazali-kak-zaschitit-sdelki-s-nedvizhimostju/",
+          "title": "Ямал возглавил Урал по зарплатным предложениям",
+          "date": "2026-12-11",
+          "url": "https://sever-press.ru/news/ekonomika/jamal-vozglavil-ural-po-zarplatnym-predlozhenijam/",
+          "citations": 8,
+          "ic": 0.4
+        },
+        {
+          "title": "Где встретить Новый год на Ямале: 10 идей для незабываемого праздника",
+          "date": "2026-12-07",
+          "url": "https://sever-press.ru/narrative/obschestvo/gde-vstretit-novyj-god-na-jamale-10-idej-dlja-nezabyvaemogo-prazdnika/",
+          "citations": 7,
+          "ic": 0.705
+        },
+        {
+          "title": "Молодежи в России хотят помочь бесплатно увидеть Крайний Север",
+          "date": "2026-12-11",
+          "url": "https://sever-press.ru/news/obschestvo/molodezhi-v-rossii-hotjat-pomoch-besplatno-uvidet-krajnij-sever/",
+          "citations": 7,
+          "ic": 0.189
+        },
+        {
+          "title": "Для жителей округа начали работу сайт и чат-бот программы \"Ямал 100\"",
+          "date": "2026-12-08",
+          "url": "https://sever-press.ru/news/obschestvo/dlja-zhitelej-okruga-nachali-rabotu-sajt-i-chat-bot-programmy-jamal-100/",
           "citations": 7,
           "ic": 0.007
         },
         {
-          "title": "Стоматологи Нового Уренгоя спасли зубы ребенку после падения с самоката",
-          "date": "2026-12-02",
-          "url": "https://sever-press.ru/news/zdorove/stomatologi-novogo-urengoja-spasli-zuby-rebenku-posle-padenija-s-samokata/",
-          "citations": 6,
-          "ic": 0.324
+          "title": "Документалист \"Ямал-Медиа\" стал заслуженным журналистом округа",
+          "date": "2026-12-07",
+          "url": "https://sever-press.ru/news/obschestvo/dokumentalist-jamal-media-stal-zasluzhennym-zhurnalistom-okruga/",
+          "citations": 7,
+          "ic": 0.007
         },
         {
-          "title": "Власти Салехарда предложили пути объезда ледового городка у \"Геолога\"",
-          "date": "2026-12-03",
-          "url": "https://sever-press.ru/news/obschestvo/vlasti-saleharda-predlozhili-puti-obezda-ledovogo-gorodka-u-geologa/",
-          "citations": 6,
-          "ic": 0.198
-        },
-        {
-          "title": "Ямал в декабре ждут два звездопада и суперлуние",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/pogoda/jamaltsev-v-dekabre-zhdut-dva-zvezdopada-i-superlunie/",
-          "citations": 6,
-          "ic": 0.167
-        },
-        {
-          "title": "Кусенко заменит Бандурко на посту главы Губкинского",
-          "date": "2026-12-01",
-          "url": "https://sever-press.ru/news/politika/kusenko-podmenit-bandurko-na-postu-glavy-gubkinskogo/",
-          "citations": 6,
-          "ic": 0.046
-        },
-        {
-          "title": "Младшеклассники Салехарда останутся дома из-за морозов",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/obrazovanie/mladsheklassniki-saleharda-ostanutsja-doma-iz-za-morozov-2/",
+          "title": "Жителям Салехарда разъяснили, где можно кормить птиц и не нарваться на штраф",
+          "date": "2026-12-08",
+          "url": "https://sever-press.ru/news/obschestvo/zhitelja-saleharda-razjasnili-gde-mozhno-kormit-ptits-i-ne-narvatsja-na-shtraf/",
           "citations": 6,
           "ic": 0.006
         },
         {
-          "title": "Под Ноябрьском инспекторы вытащили застрявший в кювете автобус",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/proisshestviya/pod-nojabrskom-inspektory-vytaschili-zastrjavshij-v-kjuvete-avtobus/",
+          "title": "Коробка счастья: как правильно собрать сладкий подарок для ребенка на Новый год",
+          "date": "2026-12-07",
+          "url": "https://sever-press.ru/news/obschestvo/korobka-schastja-kak-na-jamale-sobrat-nedorogoj-sladkij-podarok-dlja-rebenka/",
           "citations": 5,
-          "ic": 0.298
+          "ic": 0.168
         },
         {
-          "title": "Мороз крепчает: на Ямале резко похолодает до -32 градусов",
-          "date": "2026-11-30",
-          "url": "https://sever-press.ru/news/pogoda/moroz-krepchaet-na-jamale-rezko-poholodalo-do-32-gradusov/",
+          "title": "Дофаминовый декор к Новому году: как украсить дом и не устать от огней до праздника",
+          "date": "2026-12-04",
+          "url": "https://sever-press.ru/narrative/obschestvo/dofaminovyj-dekor-k-novomu-godu-kak-ukrasit-dom-i-ne-ustat-ot-ognej-do-prazdnika/",
           "citations": 5,
           "ic": 0.166
         }
       ],
       "topCitingMedia": [
         {
-          "title": "Синоптики спрогнозировали усиление морозов на Ямале во второй половине декабря",
-          "date": "2026-12-03",
+          "title": "Львова-Белова обсудила на Ямале устройство в семьи детей из соцучреждений",
+          "date": "2026-12-11",
           "media": "RT (russiatoday.ru)",
-          "url": "https://russiatoday.ru/nopolitics/news/1717744-sinoptiki-yamal-moroz",
+          "url": "https://russiatoday.ru/russia/news/1722096-lvova-belova-yamal",
           "city": "Москва",
-          "ic": 0.754
+          "ic": 0.769
         },
         {
-          "title": "Зоозащитники требуют отменить закон об эвтаназии бездомных собак на Ямале",
-          "date": "2026-11-30",
+          "title": "На Ямале выплату на жилье молодым семьям коренных северян увеличат на 1 млн рублей",
+          "date": "2026-12-09",
+          "media": "RT (russiatoday.ru)",
+          "url": "https://russiatoday.ru/russia/news/1720894-region-podderzhka-narody",
+          "city": "Москва",
+          "ic": 0.763
+        },
+        {
+          "title": "В Новом Уренгое устанавливают личность мужчины, умершего не менее 30 лет назад",
+          "date": "2026-12-09",
+          "media": "RT (russiatoday.ru)",
+          "url": "https://russiatoday.ru/russia/news/1720896-region-smert-rassledovanie",
+          "city": "Москва",
+          "ic": 0.763
+        },
+        {
+          "title": "Эксперт раскрыл уникальную особенность козьего молока",
+          "date": "2026-12-13",
           "media": "Ura.ru (ura.news)",
-          "url": "https://ura.news/news/1053148520",
+          "url": "https://ura.news/news/1053152579",
           "city": "Екатеринбург",
-          "ic": 0.566
+          "ic": 0.544
         },
         {
-          "title": "На Ямале новогодние ели подорожали на 3,9%",
-          "date": "2026-11-30",
+          "title": "Россиянам предложили 10 способов встретить Новый год на Ямале",
+          "date": "2026-12-07",
           "media": "РИАМО (riamo.ru)",
-          "url": "https://riamo.ru/news/ekonomika/na-jamale-novogodnie-eli-podorozhali-na-39/",
+          "url": "https://riamo.ru/news/turizm/rossijanam-predlozhili-10-sposobov-vstretit-novyj-god-na-jamale/",
           "city": "Красногорск",
-          "ic": 0.442
+          "ic": 0.406
         },
         {
-          "title": "Первый на Ямале электробус вышел на маршрут в Салехарде",
-          "date": "2026-11-30",
+          "title": "Орнитолог объяснил, чем грозит кормление голубей у магазинов",
+          "date": "2026-12-07",
           "media": "РИАМО (riamo.ru)",
-          "url": "https://riamo.ru/news/transport/pervyj-na-jamale-elektrobus-vyshel-na-marshrut-v-saleharde/",
+          "url": "https://riamo.ru/news/obschestvo/ornitolog-objasnil-chem-grozit-kormlenie-golubej-u-magazinov/",
           "city": "Красногорск",
-          "ic": 0.442
+          "ic": 0.406
         },
         {
-          "title": "Жительница Ямала предложила оплачивать подтяжку груди по ОМС",
-          "date": "2026-12-02",
+          "title": "Цены на вторичное жилье снизились в четырех городах Ямала",
+          "date": "2026-12-10",
           "media": "РИАМО (riamo.ru)",
-          "url": "https://riamo.ru/news/zdravoohranenie/zhitelnitsa-jamala-predlozhila-oplachivat-podtjazhku-grudi-po-oms/",
+          "url": "https://riamo.ru/news/nedvizhimost/tseny-na-vtorichnoe-zhile-snizilis-v-chetyreh-gorodah-jamala/",
           "city": "Красногорск",
-          "ic": 0.438
+          "ic": 0.401
         },
         {
-          "title": "Работодатели Ямала предлагают специалистам до 397 тысяч рублей",
-          "date": "2026-12-02",
+          "title": "Три способа помогут разделать сельдь для салатов и закусок",
+          "date": "2026-12-10",
           "media": "РИАМО (riamo.ru)",
-          "url": "https://riamo.ru/news/ekonomika/rabotodateli-jamala-predlagajut-spetsialistam-do-397-tysjach-rublej/",
+          "url": "https://riamo.ru/news/obschestvo/tri-sposoba-pomogut-razdelat-seld-dlja-salatov-i-zakusok/",
           "city": "Красногорск",
-          "ic": 0.438
+          "ic": 0.401
         },
         {
-          "title": "На Ямале салюты разрешают запускать только на специальных площадках",
-          "date": "2026-12-04",
+          "title": "Психолог объяснила, почему романтика в GTA VI возмутила часть мужчин",
+          "date": "2026-12-08",
           "media": "РИАМО (riamo.ru)",
-          "url": "https://riamo.ru/news/obschestvo/na-jamale-saljuty-razreshajut-zapuskat-tolko-na-spetsialnyh-ploschadkah/",
+          "url": "https://riamo.ru/news/obschestvo/psiholog-objasnila-pochemu-romantika-v-gta-vi-vozmutila-chast-muzhchin/",
           "city": "Красногорск",
-          "ic": 0.417
+          "ic": 0.408
         },
         {
-          "title": "Ямало-Ненецкий центр сообщил о похолодании до −38 °C в декабре",
-          "date": "2026-12-03",
+          "title": "В Новом Уренгое ищут сведения о мужчине, умершем не менее 30 лет назад",
+          "date": "2026-12-09",
+          "media": "Царьград (tsargrad.tv)",
+          "url": "https://tsargrad.tv/novost/v-novom-urengoe-ishhut-svedenija-o-muzhchine-umershem-ne-menee-30-let-nazad_1993075",
+          "city": "Москва",
+          "ic": 0.382
+        },
+        {
+          "title": "В Новом Уренгое ищут личность умершего не менее 30 лет назад мужчины",
+          "date": "2026-12-09",
           "media": "Ридус (ridus.ru)",
-          "url": "https://www.ridus.ru/yamalo-neneckij-centr-soobshil-o-poholodanii-do--38--c-v-dekabre-1005370.html",
+          "url": "https://www.ridus.ru/v-novom-urengoe-ishut-lichnost-umershego-ne-menee-30-let-nazad-muzhchiny-1009813.html",
           "city": "Москва",
-          "ic": 0.336
+          "ic": 0.339
         },
         {
-          "title": "Сотрудники Госавтоинспекции ЯНАО вытащили застрявший в кювете автобус",
-          "date": "2026-11-30",
+          "title": "На Ямале за неделю выявили 281 случай гриппа и почти 8 тысяч ОРВИ",
+          "date": "2026-12-08",
           "media": "Общественная служба новостей (osnmedia.ru)",
-          "url": "https://www.osnmedia.ru/proisshestviya/sotrudniki-gosavtoinspektsii-yanao-vytashhili-zastryavshij-v-kyuvete-avtobus/",
+          "url": "https://www.osnmedia.ru/obshhestvo/na-yamale-za-nedelyu-vyyavili-281-sluchaj-grippa-i-pochti-8-tysyach-orvi/",
+          "city": "Москва",
+          "ic": 0.295
+        },
+        {
+          "title": "Север-Пресс: в Салехарде подняли цену квадратного метра на 2,24%",
+          "date": "2026-12-10",
+          "media": "Общественная служба новостей (osnmedia.ru)",
+          "url": "https://www.osnmedia.ru/ekonomika/sever-press-v-saleharde-podnyali-tsenu-kvadratnogo-metra-na-2-24/",
+          "city": "Москва",
+          "ic": 0.292
+        },
+        {
+          "title": "Жителям и гостям Ямала предложили программу празднования Нового года",
+          "date": "2026-12-07",
+          "media": "Общественная служба новостей (osnmedia.ru)",
+          "url": "https://www.osnmedia.ru/obshhestvo/zhitelyam-i-gostyam-yamala-predlozhili-programmu-prazdnovaniya-novogo-goda/",
           "city": "Москва",
           "ic": 0.294
         },
         {
-          "title": "В ЯНАО врачи спасли зубы ребенку после падения с самоката",
-          "date": "2026-12-02",
-          "media": "Общественная служба новостей (osnmedia.ru)",
-          "url": "https://www.osnmedia.ru/obshhestvo/v-yanao-vrachi-spasli-zuby-rebenku-posle-padeniya-s-samokata/",
-          "city": "Москва",
-          "ic": 0.294
+          "title": "Эксперты сравнили зарплатные предложения Южного Урала с регионами УрФО",
+          "date": "2026-12-11",
+          "media": "ИА Башинформ",
+          "url": "https://www.bashinform.ru/news/social/2026-12-11/eksperty-sravnili-zarplatnye-predlozheniya-yuzhnogo-urala-s-regionami-urfo-4674047",
+          "city": "Уфа",
+          "ic": 0.229
         },
         {
-          "title": "В ЯНАО полиция пресекла сбыт килограмма наркотиков",
-          "date": "2026-12-01",
-          "media": "Общественная служба новостей (osnmedia.ru)",
-          "url": "https://www.osnmedia.ru/proisshestviya/v-yanao-politsiya-presekla-sbyt-kilogramma-narkotikov/",
-          "city": "Москва",
-          "ic": 0.294
-        },
-        {
-          "title": "Протоиерей рассказал о переменах в людях в эпоху ИИ",
-          "date": "2026-12-06",
+          "title": "Молодежи в России предложили оплатить поездки на Крайний Север по аналогу Пушкинской карты",
+          "date": "2026-12-11",
           "media": "NewsLab.ru",
-          "url": "https://newslab.ru/news/1448364",
+          "url": "https://newslab.ru/news/1449230",
           "city": "Красноярск",
-          "ic": 0.188
+          "ic": 0.183
         },
         {
-          "title": "Как дневной свет защищает от близорукости",
-          "date": "2026-12-01",
+          "title": "Как сделать дофаминовый декор к Новому году и не устать от огней раньше времени",
+          "date": "2026-12-07",
           "media": "Первое областное (1obl.ru)",
-          "url": "https://www.1obl.ru/news/zdorov/kak-dnevnoy-svet-zashchishchaet-ot-blizorukosti/",
+          "url": "https://www.1obl.ru/news/o-lyudyakh/kak-sdelat-dofaminovyy-dekor-k-novomu-godu-i-ne-ustat-ot-ogney-ranshe-vremeni/",
           "city": "Челябинск",
           "ic": 0.162
         },
         {
-          "title": "Арктический воздух принесет резкое похолодание на Южный Урал в начале декабря",
-          "date": "2026-11-30",
+          "title": "Какой сладкий новогодний подарок не навредит ребенку: изучаем состав",
+          "date": "2026-12-08",
           "media": "Первое областное (1obl.ru)",
-          "url": "https://www.1obl.ru/news/o-lyudyakh/arkticheskiy-vozdukh-prineset-rezkoe-pokholodanie-na-yuzhnyy-ural-v-nachale-dekabrya/",
+          "url": "https://www.1obl.ru/news/o-lyudyakh/kakoy-sladkiy-novogodniy-podarok-ne-navredit-rebenku-izuchaem-sostav/",
           "city": "Челябинск",
-          "ic": 0.162
+          "ic": 0.164
         },
         {
-          "title": "Самая большая Луна года взойдет над Южным Уралом в декабре",
-          "date": "2026-11-30",
+          "title": "Эксперты сравнили зарплатные предложения Южного Урала с другими регионами УрФО",
+          "date": "2026-12-11",
           "media": "Первое областное (1obl.ru)",
-          "url": "https://www.1obl.ru/news/o-lyudyakh/v-dekabre-yuzhnouraltsy-uvidyat-dva-zvezdopada-i-superlunie/",
+          "url": "https://www.1obl.ru/news/o-lyudyakh/eksperty-sravnili-zarplatnye-predlozheniya-yuzhnogo-urala-s-drugimi-regionami-urfo/",
           "city": "Челябинск",
-          "ic": 0.162
+          "ic": 0.165
         },
         {
-          "title": "Ледовый городок в Салехарде перекрыл проезд к домам",
-          "date": "2026-12-03",
+          "title": "Какая лопата победит снег: выбираем инвентарь для уборки на Южном Урале",
+          "date": "2026-12-11",
+          "media": "Первое областное (1obl.ru)",
+          "url": "https://www.1obl.ru/news/o-lyudyakh/kakaya-lopata-pobedit-sneg-vybiraem-inventar-dlya-uborki-na-yuzhnom-urale/",
+          "city": "Челябинск",
+          "ic": 0.165
+        },
+        {
+          "title": "На Ямале женщина умерла от потери крови после воспитательных мер родного брата",
+          "date": "2026-12-10",
           "media": "Вслух.ru (vsluh.ru)",
-          "url": "https://vsluh.ru/novosti/obshchestvo/ledovyy-gorodok-v-salekharde-perekryl-proezd-k-domam_432322/",
+          "url": "https://vsluh.ru/novosti/proisshestviya/na-yamale-zhenshchina-umerla-ot-poteri-krovi-posle-vospitatelnykh-mer-rodnogo-brata_432518/",
           "city": "Тюмень",
-          "ic": 0.152
-        },
-        {
-          "title": "Атака БПЛА на Херсонскую область 04.12.2026: Сальдо сообщил о погибших и раненых, отключениях света - последние новости",
-          "date": "2026-12-04",
-          "media": "Новосвят (novosvyat.ru)",
-          "url": "https://novosvyat.ru/page/270251/",
-          "city": "Екатеринбург",
-          "ic": 0.095
-        },
-        {
-          "title": "Жители Нового Уренгоя пожаловались на нашествие голубей из-за любительницы птиц",
-          "date": "2026-11-30",
-          "media": "НИА Красноярск",
-          "url": "https://24rus.ru/news/society/252232.html",
-          "city": "Красноярск",
-          "ic": 0.08
+          "ic": 0.153
         }
       ]
     },
@@ -724,258 +884,298 @@
       "id": "ks",
       "name": "Красный Север",
       "icSeries": [
-        0.493,
         0.177,
         0.141,
-        2.381
+        2.381,
+        0.375
       ],
       "latest": {
-        "articles": 120,
-        "citations": 135,
-        "ic": 2.381,
-        "prevIc": 0.141,
-        "icDeltaAbs": 2.24,
-        "icDeltaPct": 1588.652482
+        "articles": 98,
+        "citations": 68,
+        "ic": 0.375,
+        "prevIc": 2.381,
+        "icDeltaAbs": -2.006,
+        "icDeltaPct": -84.250315
       },
       "topByIc": [
         {
-          "title": "Культура на льду: команда губернатора Ямала сыграет в хоккей со слушателями Высшей школы управления",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/sport/kultura-na-ldu-komanda-gubernatora-jamala-sygraet-v-hokkej-so-slushateljami-vysshej-shkoly-upravlenija",
-          "citations": 15,
-          "ic": 1.342
-        },
-        {
-          "title": "Артемий Лебедев прилетел в столицу Ямала с лекцией об упаковке смыслов",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/obschestvo/artemij-lebedev-priletel-v-stolitsu-jamala-s-lektsiej-ob-upakovke-smyslov",
-          "citations": 5,
-          "ic": 0.557
-        },
-        {
-          "title": "Рейсы из Москвы в Новый Уренгой перенесли из‑за ограничений",
-          "date": "2026-12-03",
-          "url": "https://ks-yanao.ru/news/obschestvo/rejsy-iz-moskvy-v-novyj-urengoj-3-dekabrja-perenesli-izza-ogranichenij",
+          "title": "Аномальный мороз на Ямале оставил дома учеников младших классов",
+          "date": "2026-12-07",
+          "url": "https://ks-yanao.ru/news/obschestvo/anomalnyj-moroz-na-jamale-ostavil-doma-uchenikov-mladshih-klassov",
           "citations": 2,
-          "ic": 0.328
+          "ic": 0.309
         },
         {
-          "title": "Артюхов: строительство крупнейшего в Арктике курорта стартует уже в декабре",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/obschestvo/artjuhov-stroitelstvo-krupnejshego-v-arktike-kurorta-startuet-uzhe-v-dekabre",
+          "title": "Четверо юных музыкантов получили звание \"Новые имена Ямала\"",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/kultura/chetvero-junyh-muzykantov-poluchili-zvanie-novye-imena-jamala",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Школьники 13 населенных пунктов Ямала остались дома из-за мороза",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/shkolniki-13-naselennyh-punktov-jamala-ostalis-doma-iz-za-moroza",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Ямальцам добавили авиарейсы на востребованном маршруте",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/jamaltsam-dobavili-aviarejsy-na-vostrebovannom-marshrute-v-novogodnie-prazdniki",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Погода на Ямале 9 декабря: где ждать ветер 20 м/с и метель",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/pogoda-na-jamale-9-dekabrja-gde-zhdat-veter-20-ms-i-metel",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Названы трассы Ямала, на которые вышли стада оленей",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/voditeljam-nazvali-trassy-jamala-gde-mozhno-vstretit-stada-olenej",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "На Ямале 439 пациентов вернулись домой благодаря санавиации",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/na-jamale-439-severjan-vernulis-domoj-blagodarja-sanaviatsii",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Ямал Ири и его помощники устроят в Салехарде \"Волшебство по-ямальски\"",
+          "date": "2026-12-11",
+          "url": "https://ks-yanao.ru/news/obschestvo/jamal-iri-i-ego-pomoschniki-ustrojat-v-saleharde-volshebstvo-po-jamalski",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Артюхов выделил важные цели для Ямала по итогам прямой линии Путина",
+          "date": "2026-12-11",
+          "url": "https://ks-yanao.ru/news/obschestvo/artjuhov-vydelil-vazhnye-tseli-dlja-jamala-po-itogam-prjamoj-linii-putina",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "АК \"Ямал\" открыла продажу билетов на прямые рейсы на лето 2027 года",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/ak-jamal-otkryla-prodazhu-biletov-na-prjamye-rejsy-na-leto-2027-goda",
           "citations": 3,
-          "ic": 0.044
-        },
-        {
-          "title": "Врачи борются за жизнь единственного выжившего при пожаре в ДНТ \"Север\"",
-          "date": "2026-12-03",
-          "url": "https://ks-yanao.ru/news/obschestvo/vrachi-borjutsja-za-zhizn-edinstvennogo-vyzhivshego-pri-pozhare-v-dnt-sever",
-          "citations": 7,
-          "ic": 0.007
-        },
-        {
-          "title": "Готовим конверты: как и куда отправить послание главному Деду Морозу Ямала",
-          "date": "2026-12-04",
-          "url": "https://ks-yanao.ru/news/obschestvo/gotovim-konverty-kak-i-kuda-otpravit-poslanie-glavnomu-dedu-morozu-jamala",
-          "citations": 6,
-          "ic": 0.006
-        },
-        {
-          "title": "Жителю Салехарда грозит уголовное дело за пьяную езду без прав",
-          "date": "2026-12-03",
-          "url": "https://ks-yanao.ru/news/proisshestviya/zhitelju-saleharda-grozit-ugolovnoe-delo-za-pjanuju-ezdu-bez-prav",
-          "citations": 5,
-          "ic": 0.005
-        },
-        {
-          "title": "\"От масштаба - мурашки\": федеральные управленцы культуры оценили гостеприимство Ямала",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/kultura/ot-masshtaba-murashki-federalnye-upravlentsy-kultury-otsenili-gostepriimstvo-jamala",
-          "citations": 4,
-          "ic": 0.004
-        },
-        {
-          "title": "В приюте для животных \"Умка\" в Муравленко произошел пожар: что известно",
-          "date": "2026-11-30",
-          "url": "https://ks-yanao.ru/news/proisshestviya/v-prijute-dlja-zhivotnyh-umka-v-muravlenko-proizoshel-pozhar",
-          "citations": 4,
-          "ic": 0.004
-        },
-        {
-          "title": "Поезда с Ямала в Москву и Санкт-Петербург вернулись к обычному расписанию",
-          "date": "2026-12-01",
-          "url": "https://ks-yanao.ru/news/obschestvo/poezda-s-jamala-v-moskvu-i-sankt-peterburg-vernulis-k-obychnomu-raspisaniju",
-          "citations": 4,
-          "ic": 0.004
+          "ic": 0.003
         }
       ],
       "topByCitations": [
         {
-          "title": "Культура на льду: команда губернатора Ямала сыграет в хоккей со слушателями Высшей школы управления",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/sport/kultura-na-ldu-komanda-gubernatora-jamala-sygraet-v-hokkej-so-slushateljami-vysshej-shkoly-upravlenija",
-          "citations": 15,
-          "ic": 1.342
-        },
-        {
-          "title": "Врачи борются за жизнь единственного выжившего при пожаре в ДНТ \"Север\"",
-          "date": "2026-12-03",
-          "url": "https://ks-yanao.ru/news/obschestvo/vrachi-borjutsja-za-zhizn-edinstvennogo-vyzhivshego-pri-pozhare-v-dnt-sever",
-          "citations": 7,
-          "ic": 0.007
-        },
-        {
-          "title": "Готовим конверты: как и куда отправить послание главному Деду Морозу Ямала",
-          "date": "2026-12-04",
-          "url": "https://ks-yanao.ru/news/obschestvo/gotovim-konverty-kak-i-kuda-otpravit-poslanie-glavnomu-dedu-morozu-jamala",
-          "citations": 6,
-          "ic": 0.006
-        },
-        {
-          "title": "Артемий Лебедев прилетел в столицу Ямала с лекцией об упаковке смыслов",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/obschestvo/artemij-lebedev-priletel-v-stolitsu-jamala-s-lektsiej-ob-upakovke-smyslov",
-          "citations": 5,
-          "ic": 0.557
-        },
-        {
-          "title": "Жителю Салехарда грозит уголовное дело за пьяную езду без прав",
-          "date": "2026-12-03",
-          "url": "https://ks-yanao.ru/news/proisshestviya/zhitelju-saleharda-grozit-ugolovnoe-delo-za-pjanuju-ezdu-bez-prav",
-          "citations": 5,
-          "ic": 0.005
-        },
-        {
-          "title": "\"От масштаба - мурашки\": федеральные управленцы культуры оценили гостеприимство Ямала",
-          "date": "2026-12-02",
-          "url": "https://ks-yanao.ru/news/kultura/ot-masshtaba-murashki-federalnye-upravlentsy-kultury-otsenili-gostepriimstvo-jamala",
+          "title": "Четверо юных музыкантов получили звание \"Новые имена Ямала\"",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/kultura/chetvero-junyh-muzykantov-poluchili-zvanie-novye-imena-jamala",
           "citations": 4,
           "ic": 0.004
         },
         {
-          "title": "В приюте для животных \"Умка\" в Муравленко произошел пожар: что известно",
-          "date": "2026-11-30",
-          "url": "https://ks-yanao.ru/news/proisshestviya/v-prijute-dlja-zhivotnyh-umka-v-muravlenko-proizoshel-pozhar",
+          "title": "Школьники 13 населенных пунктов Ямала остались дома из-за мороза",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/shkolniki-13-naselennyh-punktov-jamala-ostalis-doma-iz-za-moroza",
           "citations": 4,
           "ic": 0.004
         },
         {
-          "title": "Поезда с Ямала в Москву и Санкт-Петербург вернулись к обычному расписанию",
-          "date": "2026-12-01",
-          "url": "https://ks-yanao.ru/news/obschestvo/poezda-s-jamala-v-moskvu-i-sankt-peterburg-vernulis-k-obychnomu-raspisaniju",
+          "title": "Ямальцам добавили авиарейсы на востребованном маршруте",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/jamaltsam-dobavili-aviarejsy-na-vostrebovannom-marshrute-v-novogodnie-prazdniki",
           "citations": 4,
           "ic": 0.004
         },
         {
-          "title": "На ямальских дорогах за сутки пострадали двое водителей",
-          "date": "2026-12-01",
-          "url": "https://ks-yanao.ru/news/proisshestviya/na-jamalskih-dorogah-za-sutki-postradali-dvoe-voditelej",
+          "title": "Погода на Ямале 9 декабря: где ждать ветер 20 м/с и метель",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/pogoda-na-jamale-9-dekabrja-gde-zhdat-veter-20-ms-i-metel",
           "citations": 4,
           "ic": 0.004
         },
         {
-          "title": "Стали известны победители театрального фестиваля \"Ямальская рампа\"",
-          "date": "2026-12-01",
-          "url": "https://ks-yanao.ru/news/kultura/stali-izvestny-pobediteli-teatralnogo-festivalja-jamalskaja-rampa",
+          "title": "Названы трассы Ямала, на которые вышли стада оленей",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/voditeljam-nazvali-trassy-jamala-gde-mozhno-vstretit-stada-olenej",
           "citations": 4,
           "ic": 0.004
+        },
+        {
+          "title": "На Ямале 439 пациентов вернулись домой благодаря санавиации",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/na-jamale-439-severjan-vernulis-domoj-blagodarja-sanaviatsii",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Ямал Ири и его помощники устроят в Салехарде \"Волшебство по-ямальски\"",
+          "date": "2026-12-11",
+          "url": "https://ks-yanao.ru/news/obschestvo/jamal-iri-i-ego-pomoschniki-ustrojat-v-saleharde-volshebstvo-po-jamalski",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "Артюхов выделил важные цели для Ямала по итогам прямой линии Путина",
+          "date": "2026-12-11",
+          "url": "https://ks-yanao.ru/news/obschestvo/artjuhov-vydelil-vazhnye-tseli-dlja-jamala-po-itogam-prjamoj-linii-putina",
+          "citations": 4,
+          "ic": 0.004
+        },
+        {
+          "title": "АК \"Ямал\" открыла продажу билетов на прямые рейсы на лето 2027 года",
+          "date": "2026-12-09",
+          "url": "https://ks-yanao.ru/news/obschestvo/ak-jamal-otkryla-prodazhu-biletov-na-prjamye-rejsy-na-leto-2027-goda",
+          "citations": 3,
+          "ic": 0.003
+        },
+        {
+          "title": "Новый вокзал в Пуровске принял более 120 тысяч пассажиров",
+          "date": "2026-12-08",
+          "url": "https://ks-yanao.ru/news/obschestvo/novyj-vokzal-v-purovske-prinjal-bolee-120-tysjach-passazhirov",
+          "citations": 3,
+          "ic": 0.003
         }
       ],
       "topCitingMedia": [
         {
-          "title": "Артюхов анонсировал начало строительства горнолыжного курорта",
-          "date": "2026-12-02",
+          "title": "Ямальскую деревню, которую хотел возродить Харючи, ликвидируют",
+          "date": "2026-12-07",
           "media": "Ura.ru (ura.news)",
-          "url": "https://ura.news/news/1053149383",
+          "url": "https://ura.news/news/1053150588",
           "city": "Екатеринбург",
-          "ic": 0.553
+          "ic": 0.539
         },
         {
-          "title": "Артемий Лебедев приехал в Салехард и прочел лекцию для управленцев от культуры",
-          "date": "2026-12-02",
-          "media": "Ura.ru (ura.news)",
-          "url": "https://ura.news/news/1053149388",
-          "city": "Екатеринбург",
-          "ic": 0.553
-        },
-        {
-          "title": "Губернатор Артюхов анонсировал начало строительства курорта в 2026",
-          "date": "2026-12-02",
-          "media": "Царьград (tsargrad.tv)",
-          "url": "https://tsargrad.tv/novost/gubernator-artjuhov-anonsiroval-nachalo-stroitelstva-kurorta-v-2026_1981371",
-          "city": "Москва",
-          "ic": 0.379
-        },
-        {
-          "title": "Губернатор Ямала объявил о начале строительства курорта Рай-Из",
-          "date": "2026-12-02",
-          "media": "Ридус (ridus.ru)",
-          "url": "https://www.ridus.ru/gubernator-yamala-obyavil-o-nachale-stroitelstva-kurorta-raj-iz-1004254.html",
-          "city": "Москва",
-          "ic": 0.348
-        },
-        {
-          "title": "Вылет утреннего борта авиакомпании \"Ямал\" из Домодедово сдвинули на пять часов",
-          "date": "2026-12-03",
+          "title": "На Ямале из-за 30-градусного мороза отменили занятия для младшеклассников",
+          "date": "2026-12-07",
           "media": "RuNews24 (runews24.ru)",
-          "url": "https://runews24.ru/salekhard/03/12/2026/vyilet-utrennego-borta-aviakompanii-yamal-iz-domodedovo-sdvinuli-na-pyat-chasov",
+          "url": "https://runews24.ru/salekhard/07/12/2026/na-yamale-iz-za-30-gradusnogo-moroza-otmenili-zanyatiya-dlya-mladsheklassnikov",
           "city": "Москва",
-          "ic": 0.327
+          "ic": 0.308
         },
         {
-          "title": "Строительство крупнейшего курорта Арктики начнется на Ямале в декабре",
-          "date": "2026-12-03",
-          "media": "Московский Комсомолец (mk-yamal.ru)",
-          "url": "https://www.mk-yamal.ru/economics/2026/12/03/stroitelstvo-krupneyshego-kurorta-arktiki-nachnetsya-na-yamale-v-dekabre.html",
-          "city": "Салехард",
-          "ic": 0.042
-        },
-        {
-          "title": "Управленцы предложат Ямалу идеи проведения Года культуры",
-          "date": "2026-12-03",
-          "media": "Московский Комсомолец (mk-yamal.ru)",
-          "url": "https://www.mk-yamal.ru/culture/2026/12/03/upravlency-predlozhat-yamalu-idei-provedeniya-goda-kultury.html",
-          "city": "Салехард",
-          "ic": 0.042
-        },
-        {
-          "title": "Маркетплейсы попросят поделиться?",
-          "date": "2026-12-02",
+          "title": "Синие горы",
+          "date": "2026-12-09",
           "media": "Красный север.ru",
-          "url": "http://krassever.ru/article/marketpleysy-poprosyat-podelit-sya",
+          "url": "http://krassever.ru/article/siniye-gory",
           "city": "Вологда",
-          "ic": 0.021
+          "ic": 0.016
         },
         {
-          "title": "Губернатор Ямала назвал срок начала строительства курорта Рай-Из",
-          "date": "2026-12-02",
-          "media": "Вестатека (vestateka.ru)",
-          "url": "https://vestateka.ru/page/201065/",
-          "city": "Новосибирск",
-          "ic": 0.01
+          "title": "О вакантной должности",
+          "date": "2026-12-07",
+          "media": "Управление Судебного департамента в Ямало-Ненецком авт. округе (usd.ynao.sudrf.ru)",
+          "url": "https://usd.ynao.sudrf.ru/modules.php?name=press_dep&op=1&did=291",
+          "city": "Салехард",
+          "ic": 0.001
         },
         {
-          "title": "День матери, 85-летие освобождения Ростова и \"Цветотерапия\": главное из жизни регионов за неделю",
-          "date": "2026-12-03",
-          "media": "АРС-Пресс (arspress.ru)",
-          "url": "https://arspress.ru/2026/12/03/36825/",
+          "title": "Край земли, ставший центром мира: невероятный рывок Ямала за 96 лет",
+          "date": "2026-12-10",
+          "media": "Новости Ямала (yamal-news.net)",
+          "url": "https://yamal-news.net/society/2026/12/10/545227.html",
+          "city": "Яр-Сале",
+          "ic": 0.001
+        },
+        {
+          "title": "Край земли, ставший центром мира: невероятный рывок Ямала за 96 лет",
+          "date": "2026-12-10",
+          "media": "Seldon.News (myseldon.com/ru)",
+          "url": "https://myseldon.com/ru/news/index/354913931",
           "city": "Москва",
           "ic": 0.001
         },
         {
-          "title": "Погибших при пожаре в ДНТ \"Север\" в Салехарде похоронят в Гродно",
-          "date": "2026-12-03",
+          "title": "СФР: на Ямале участникам СВО доступно более 30 мер поддержки",
+          "date": "2026-12-10",
+          "media": "БезФормата Муравленко (muravlenko.bezformata.com)",
+          "url": "https://salehard.bezformata.com/listnews/sfr-na-yamale/166773342/",
+          "city": "Муравленко",
+          "ic": 0.001
+        },
+        {
+          "title": "СФР: на Ямале участникам СВО доступно более 30 мер поддержки",
+          "date": "2026-12-10",
           "media": "Красный Север (s30255703447.mirtesen.ru)",
-          "url": "https://s30255703447.mirtesen.ru/blog/43416412574",
+          "url": "https://s30255703447.mirtesen.ru/blog/43977301316",
           "city": "Новый Уренгой",
           "ic": 0.001
         },
         {
-          "title": "Врачи борются за жизнь единственного выжившего при пожаре в ДНТ \"Север\"",
-          "date": "2026-12-03",
+          "title": "На Ямале из-за 30-градусного мороза отменили занятия для младшеклассников",
+          "date": "2026-12-07",
           "media": "Seldon.News (myseldon.com/ru)",
-          "url": "https://myseldon.com/ru/news/index/354621347",
+          "url": "https://myseldon.com/ru/news/index/354762787",
           "city": "Москва",
+          "ic": 0.001
+        },
+        {
+          "title": "На Ямале ликвидируют деревню Тибей-Сале, где нет прописанных жителей",
+          "date": "2026-12-07",
+          "media": "СМИ2 (smi2.ru)",
+          "url": "https://smi2.ru/article/193405133",
+          "city": "Москва",
+          "ic": 0.001
+        },
+        {
+          "title": "Живой поток на асфальте: как водителям и оленеводам безопасно поделить дороги Ямала",
+          "date": "2026-12-07",
+          "media": "Новости Ямала (yamal-news.net)",
+          "url": "https://yamal-news.net/society/2026/12/07/543951.html",
+          "city": "Яр-Сале",
+          "ic": 0.001
+        },
+        {
+          "title": "Живой поток на асфальте: как водителям и оленеводам безопасно поделить дороги Ямала",
+          "date": "2026-12-07",
+          "media": "Seldon.News (myseldon.com/ru)",
+          "url": "https://myseldon.com/ru/news/index/354770237",
+          "city": "Москва",
+          "ic": 0.001
+        },
+        {
+          "title": "Мужчина с головой филина из загадочного клада: чем еще известна ямальская деревня-призрак Тибей-Сале",
+          "date": "2026-12-07",
+          "media": "Новости Ямала (yamal-news.net)",
+          "url": "https://yamal-news.net/society/2026/12/07/544055.html",
+          "city": "Яр-Сале",
+          "ic": 0.001
+        },
+        {
+          "title": "Ямальскую деревню, которую хотел возродить Харючи, ликвидируют",
+          "date": "2026-12-07",
+          "media": "Seldon.News (myseldon.com/ru)",
+          "url": "https://myseldon.com/ru/news/index/354783183",
+          "city": "Москва",
+          "ic": 0.001
+        },
+        {
+          "title": "Мужчина с головой филина из загадочного клада: чем еще известна ямальская деревня-призрак Тибей-Сале",
+          "date": "2026-12-07",
+          "media": "Seldon.News (myseldon.com/ru)",
+          "url": "https://myseldon.com/ru/news/index/354784158",
+          "city": "Москва",
+          "ic": 0.001
+        },
+        {
+          "title": "Снег, изморозь и до ?38: прогноз погоды на Ямале на 7 декабря",
+          "date": "2026-12-07",
+          "media": "Новости Ямала (yamal-news.net)",
+          "url": "https://yamal-news.net/society/2026/12/07/543824.html",
+          "city": "Яр-Сале",
+          "ic": 0.001
+        },
+        {
+          "title": "Снег, изморозь и до −38: прогноз погоды на Ямале на 7 декабря",
+          "date": "2026-12-07",
+          "media": "БезФормата Тарко-Сале (tarko-sale.bezformata.com)",
+          "url": "https://salehard.bezformata.com/listnews/pogodi-na-yamale/166638598/",
+          "city": "Тарко-Сале",
           "ic": 0.001
         }
       ]
@@ -3276,9 +3476,9 @@
       ]
     },
     "week": {
-      "end": "2026-12-06",
-      "label": "30.11-06.12.26",
-      "sourceFile": "Цитируемость_30.11-06.12.26.xlsx"
+      "end": "2026-12-13",
+      "label": "07.12-13.12.26",
+      "sourceFile": "Цитируемость_07.12-13.12.26.xlsx"
     }
   },
   "byMonth": {
@@ -17599,6 +17799,1185 @@
               "media": "Seldon.News (myseldon.com/ru)",
               "url": "https://myseldon.com/ru/news/index/354621347",
               "city": "Москва",
+              "ic": 0.001
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-13": {
+      "label": "07.12-13.12.26",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "sourceFile": "Цитируемость_07.12-13.12.26.xlsx",
+      "fullReport": true,
+      "weeks": [
+        {
+          "label": "16.11-22.11.26",
+          "start": "2026-11-16",
+          "end": "2026-11-22"
+        },
+        {
+          "label": "23.11-29.11.26",
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        {
+          "label": "30.11-06.12.26",
+          "start": "2026-11-30",
+          "end": "2026-12-06"
+        },
+        {
+          "label": "07.12-13.12.26",
+          "start": "2026-12-07",
+          "end": "2026-12-13"
+        }
+      ],
+      "media": [
+        {
+          "id": "ym",
+          "name": "Ямал-Медиа",
+          "icSeries": [
+            10.994,
+            14.548,
+            14.105,
+            10.622
+          ],
+          "latest": {
+            "articles": 938,
+            "citations": 1850,
+            "ic": 10.622,
+            "prevIc": 14.105,
+            "icDeltaAbs": -3.483,
+            "icDeltaPct": -24.693371
+          },
+          "topByIc": [
+            {
+              "title": "Цифровой \"Ноев ковчег\": как обычному человеку защитить свои данные",
+              "date": "2026-12-08",
+              "url": "https://yamal-media.ru/narrative/tsifrovoj-noev-kovcheg-kak-obychnomu-cheloveku-zaschitit-svoi-dannye",
+              "citations": 5,
+              "ic": 0.736
+            },
+            {
+              "title": "В Новом Уренгое неплательщице алиментов назначили принудительные работы",
+              "date": "2026-12-09",
+              "url": "https://yamal-media.ru/news/v-novom-urengoe-neplatelschitse-alimentov-naznachili-prinuditelnye-raboty",
+              "citations": 4,
+              "ic": 0.54
+            },
+            {
+              "title": "В Губкинском ребенку выплатят 150 тысяч рублей за сломанную на тротуаре ключицу",
+              "date": "2026-12-09",
+              "url": "https://yamal-media.ru/news/v-gubkinskom-rebenku-vyplatjat-150-tysjach-rublej-za-slomannuju-kljuchitsu",
+              "citations": 4,
+              "ic": 0.54
+            },
+            {
+              "title": "Артюхов: на Ямале усилят контроль за бездомными и домашними собаками",
+              "date": "2026-12-09",
+              "url": "https://yamal-media.ru/news/artjuhov-na-jamale-usiljat-kontrol-za-bezdomnymi-i-domashnimi-sobakami",
+              "citations": 4,
+              "ic": 0.54
+            },
+            {
+              "title": "Стали известны новые меры поддержки педагогов на Ямале",
+              "date": "2026-12-11",
+              "url": "https://yamal-media.ru/narrative/stali-izvestny-novye-mery-podderzhki-pedagogov-na-jamale",
+              "citations": 4,
+              "ic": 0.47
+            },
+            {
+              "title": "Генерал предложил меры контроля за выплатой в 500 тысяч участникам СВО на Ямале",
+              "date": "2026-12-10",
+              "url": "https://yamal-media.ru/news/general-predlozhil-mery-kontrolja-za-vyplatoj-v-500-tysjach-uchastnikam-svo-na-jamale",
+              "citations": 3,
+              "ic": 0.469
+            },
+            {
+              "title": "Нейросети и классика: как снять ролик по \"Морозко\" и не нарушить закон",
+              "date": "2026-12-09",
+              "url": "https://yamal-media.ru/news/nejroseti-i-klassika-kak-snjat-rolik-po-morozko-i-ne-narushit-zakon",
+              "citations": 5,
+              "ic": 0.427
+            },
+            {
+              "title": "Деликатес по цене золота: почему красная икра превратилась в роскошь",
+              "date": "2026-12-11",
+              "url": "https://yamal-media.ru/narrative/delikates-po-tsene-zolota-pochemu-krasnaja-ikra-prevratilas-v-roskosh",
+              "citations": 4,
+              "ic": 0.426
+            },
+            {
+              "title": "Киберполицейские рассказали, как распознать фейковое сообщение от босса",
+              "date": "2026-12-07",
+              "url": "https://yamal-media.ru/news/kiberpolitsejskie-rasskazali-kak-raspoznat-fejkovoe-soobschenie-ot-bossa",
+              "citations": 5,
+              "ic": 0.426
+            },
+            {
+              "title": "\"Двойка в мороз\": какие оценки нельзя ставить ученикам в день актировки",
+              "date": "2026-12-07",
+              "url": "https://yamal-media.ru/narrative/dvojka-v-moroz-kakie-otsenki-nelzja-stavit-uchenikam-v-den-aktirovki",
+              "citations": 4,
+              "ic": 0.425
+            }
+          ],
+          "topByCitations": [
+            {
+              "title": "Детский омбудсмен Мария Львова-Белова встретилась с семьями в Салехарде",
+              "date": "2026-12-11",
+              "url": "https://yamal-media.ru/news/detskij-ombudsmen-marija-lvova-belova-vstretilas-s-semjami-v-saleharde",
+              "citations": 14,
+              "ic": 0.059
+            },
+            {
+              "title": "Дмитрий Артюхов расскажет об итогах года и планах развития Ямала в прямом эфире",
+              "date": "2026-12-09",
+              "url": "https://yamal-media.ru/news/dmitrij-artjuhov-rasskazhet-ob-itogah-goda-i-planah-razvitija-jamala-v-prjamom-efire",
+              "citations": 14,
+              "ic": 0.023
+            },
+            {
+              "title": "В Салехарде организовали сбор помощи для погорельцев",
+              "date": "2026-12-12",
+              "url": "https://yamal-media.ru/news/v-saleharde-organizovali-sbor-pomoschi-dlja-pogoreltsev",
+              "citations": 10,
+              "ic": 0.054
+            },
+            {
+              "title": "В Салехарде открыли обновленную площадь со стелой \"Город трудовой доблести\"",
+              "date": "2026-12-08",
+              "url": "https://yamal-media.ru/news/v-saleharde-otkryli-obnovlennyj-memorialnyj-kompleks-na-ulitse-titova",
+              "citations": 10,
+              "ic": 0.051
+            },
+            {
+              "title": "Третья кадровая перестановка в силовом блоке ЯНАО: новое назначение в отделе ФСБ",
+              "date": "2026-12-08",
+              "url": "https://yamal-media.ru/news/otdel-fsb-v-janao-vozglavil-aleksandr-emeljanov",
+              "citations": 9,
+              "ic": 0.05
+            },
+            {
+              "title": "Юные зоозащитники Ямала попросили губернатора сохранить приюты для животных",
+              "date": "2026-12-07",
+              "url": "https://yamal-media.ru/news/junye-zoozaschitniki-jamala-poprosili-gubernatora-sohranit-prijuty-dlja-zhivotnyh",
+              "citations": 9,
+              "ic": 0.009
+            },
+            {
+              "title": "Ямал-2030: как регион привлекает инвестиции и человеческий капитал",
+              "date": "2026-12-08",
+              "url": "https://yamal-media.ru/narrative/jamal-2030-kak-region-privlekaet-investitsii-i-chelovecheskij-kapital",
+              "citations": 9,
+              "ic": 0.009
+            },
+            {
+              "title": "В Салехарде Ямал Ири поздравил юных горожан с приближающимся Новым годом",
+              "date": "2026-12-12",
+              "url": "https://yamal-media.ru/news/v-saleharde-jamal-iri-pozdravil-junyh-gorozhan-s-priblizhajuschimsja-novym-godom",
+              "citations": 9,
+              "ic": 0.009
+            },
+            {
+              "title": "Пять районов Ямала празднуют день образования вместе с округом",
+              "date": "2026-12-10",
+              "url": "https://yamal-media.ru/news/pjat-rajonov-jamala-prazdnujut-den-obrazovanija-vmeste-s-okrugom",
+              "citations": 8,
+              "ic": 0.16
+            },
+            {
+              "title": "Бесплатный проезд на общественном транспорте для волонтеров ввели в Шурышкарском районе",
+              "date": "2026-12-08",
+              "url": "https://yamal-media.ru/news/volontery-shuryshkarskogo-rajona-smogut-ezdit-na-avtobusah-besplatno",
+              "citations": 8,
+              "ic": 0.06
+            }
+          ],
+          "topCitingMedia": [
+            {
+              "title": "Жительницу ЯНАО осудили за уклонение от алиментов на четверых детей",
+              "date": "2026-12-09",
+              "media": "NEWS.ru",
+              "url": "https://news.ru/regions/zhitelnicu-yanao-osudili-za-uklonenie-ot-alimentov-na-chetveryh-detej",
+              "city": "Москва",
+              "ic": 0.537
+            },
+            {
+              "title": "Прокуратура ЯНАО добилась компенсации для ребенка за травму после падения",
+              "date": "2026-12-09",
+              "media": "NEWS.ru",
+              "url": "https://news.ru/regions/prokuratura-yanao-dobilas-kompensacii-dlya-rebenka-za-travmu-posle-padeniya",
+              "city": "Москва",
+              "ic": 0.537
+            },
+            {
+              "title": "Раскрыта судьба приютов для собак на Ямале",
+              "date": "2026-12-10",
+              "media": "NEWS.ru",
+              "url": "https://news.ru/regions/raskryta-sudba-priyutov-dlya-sobak-na-yamale",
+              "city": "Москва",
+              "ic": 0.537
+            },
+            {
+              "title": "Стала известна судьба приютов для бездомных собак на Ямале",
+              "date": "2026-12-10",
+              "media": "Радио 1 (radio1.ru)",
+              "url": "https://radio1.ru/news/obschestvo/stala-izvestna-sudba-priyutov-dlya-bezdomnih-sobak-na-yamale/",
+              "city": "Красногорск",
+              "ic": 0.382
+            },
+            {
+              "title": "МВД назвало четыре признака фейкового сообщения от \"начальника\"",
+              "date": "2026-12-07",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/mvd-nazvalo-chetyre-priznaka-fejkovogo-soobschenija-ot-nachalnika/",
+              "city": "Химки",
+              "ic": 0.422
+            },
+            {
+              "title": "Сварщики обгоняют айтишников: какие профессии принесут большие деньги в 2027 году",
+              "date": "2026-12-09",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/svarschiki-obgonjajut-ajtishnikov-kakie-professii-prinesut-bolshie-dengi-v-2027-godu/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Нейросеть против авторского права: как законно оживить героев \"Морозко\" и Гоголя",
+              "date": "2026-12-09",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/culture/nejroset-protiv-avtorskogo-prava-kak-zakonno-ozhivit-geroev-morozko-i-gogolja/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Суд встал на сторону ТНТ в споре за пародию на \"Ивана Васильевича\"",
+              "date": "2026-12-09",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/sud-vstal-na-storonu-tnt-v-spore-za-parodiju-na-ivana-vasilevicha/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Двойка в мороз: педагог разобрал законность оценок школьникам в дни актировки",
+              "date": "2026-12-07",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/obrazovanie/dvojka-v-moroz-pedagog-razobral-zakonnost-otsenok-shkolnikam-v-dni-aktirovki/",
+              "city": "Химки",
+              "ic": 0.422
+            },
+            {
+              "title": "Россиянам посоветовали собрать личный \"цифровой ковчег\" на фоне роста ИИ-атак",
+              "date": "2026-12-08",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/rossijanam-posovetovali-sobrat-lichnyj-tsifrovoj-kovcheg-na-fone-rosta-ii-atak/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "На Ямале предложили утвердить список разрешенных трат для новой выплаты бойцам СВО",
+              "date": "2026-12-10",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/na-jamale-predlozhili-utverdit-spisok-razreshennyh-trat-dlja-novoj-vyplaty-bojtsam-svo/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Педагогам помогут с оплатой съемного жилья: кому доступна мера поддержки",
+              "date": "2026-12-11",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/pedagogam-pomogut-s-oplatoj-semnogo-zhilja-komu-dostupna-mera-podderzhki/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "В России объяснили рост цен на красную икру и дали советы по ее хранению",
+              "date": "2026-12-11",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/v-rossii-objasnili-rost-tsen-na-krasnuju-ikru-i-dali-sovety-po-ee-hraneniju/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Политолог разобрал мифы и главные заслуги Конституции России",
+              "date": "2026-12-11",
+              "media": "Подмосковье сегодня (mosregtoday.ru)",
+              "url": "https://mosregtoday.ru/news/soc/politolog-razobral-mify-i-glavnye-zaslugi-konstitutsii-rossii/",
+              "city": "Химки",
+              "ic": 0.423
+            },
+            {
+              "title": "Губернатор ЯНАО рассказал, каким станет регион к 2030 году",
+              "date": "2026-12-08",
+              "media": "ИА Европейско-Азиатские новости (ЕАН)",
+              "url": "https://eanews.ru/rossiya/20261208151450/gubernator-yanao-rasskazal-kakim-stanet-region-k-2030-godu",
+              "city": "Екатеринбург",
+              "ic": 0.3
+            },
+            {
+              "title": "В ЯНАО бывшего руководителя ТСЖ обвиняют в многомиллионном хищении",
+              "date": "2026-12-07",
+              "media": "ИА Европейско-Азиатские новости (ЕАН)",
+              "url": "https://eanews.ru/rossiya/20261207171652/v-yanao-byvshego-rukovoditelya-tszh-obvinyayut-v-mnogomillionnom-hischenii",
+              "city": "Екатеринбург",
+              "ic": 0.299
+            },
+            {
+              "title": "Хакер с ИИ заменяет пятерых мошенников: что это значит для обычного человека",
+              "date": "2026-12-08",
+              "media": "RuNews24 (runews24.ru)",
+              "url": "https://runews24.ru/society/08/12/2026/xaker-s-ii-zamenyaet-pyateryix-moshennikov-chto-eto-znachit-dlya-obyichnogo-cheloveka",
+              "city": "Москва",
+              "ic": 0.31
+            },
+            {
+              "title": "Петербургские скульпторы создают ледяную Огненную Козу в Салехарде",
+              "date": "2026-12-08",
+              "media": "ОТВ # Екатеринбург",
+              "url": "https://obltv.ru/news/peterburgskie-skulptory-sozdayut-ledyanuyu-ognennuyu-kozu-v-saleharde-36377",
+              "city": "Екатеринбург",
+              "ic": 0.226
+            },
+            {
+              "title": "В Новом Уренгое стартовали всероссийские гонки на снегоходах",
+              "date": "2026-12-12",
+              "media": "ОТВ # Екатеринбург",
+              "url": "https://obltv.ru/news/v-novom-urengoe-startovali-vserossijskie-gonki-na-snegohodah-36472",
+              "city": "Екатеринбург",
+              "ic": 0.231
+            },
+            {
+              "title": "Ямал 100: как округ планирует развиваться в ближайшие пять лет, опираясь на предложения жителей",
+              "date": "2026-12-10",
+              "media": "Вслух.ru (vsluh.ru)",
+              "url": "https://vsluh.ru/novosti/politika/yamal-100-kak-okrug-planiruet-razvivatsya-v-blizhayshie-pyat-let-opirayas-na-predlozheniya-zhiteley_432526/",
+              "city": "Тюмень",
+              "ic": 0.153
+            },
+            {
+              "title": "Дмитрий Артюхов в преддверии дня рождения округа опубликовал статью о перспективах Ямала до 2030 года",
+              "date": "2026-12-08",
+              "media": "Вслух.ru (vsluh.ru)",
+              "url": "https://vsluh.ru/novosti/politika/dmitriy-artyukhov-v-preddverii-dnya-rozhdeniya-okruga-opublikoval-statyu-o-perspektivakh-yamala-do-2_432440/",
+              "city": "Тюмень",
+              "ic": 0.154
+            },
+            {
+              "title": "Площадь Трудовой Доблести открылась после реконструкции в Салехарде",
+              "date": "2026-12-08",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/08/ploshhad-trudovoy-doblesti-otkrylas-posle-rekonstrukcii-v-salekharde.html",
+              "city": "Салехард",
+              "ic": 0.042
+            },
+            {
+              "title": "Александр Емельянов возглавил отдел ФСБ в ЯНАО",
+              "date": "2026-12-08",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/politics/2026/12/08/aleksandr-emelyanov-vozglavil-otdel-fsb-v-yanao.html",
+              "city": "Салехард",
+              "ic": 0.042
+            },
+            {
+              "title": "Ямальцы задали 850 вопросов к прямой линии губернатора: названы основные темы",
+              "date": "2026-12-09",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/09/yamalcy-zadali-850-voprosov-k-pryamoy-linii-gubernatora-nazvany-osnovnye-temy.html",
+              "city": "Салехард",
+              "ic": 0.044
+            },
+            {
+              "title": "Госавтоинспекция ЯНАО назвала две трассы, где водители могут встретить оленей",
+              "date": "2026-12-09",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/09/gosavtoinspekciya-yanao-nazvala-dve-trassy-gde-voditeli-mogut-vstretit-oleney.html",
+              "city": "Салехард",
+              "ic": 0.044
+            },
+            {
+              "title": "Волонтеры Шурышкарского района получили право на бесплатный проезд в автобусах",
+              "date": "2026-12-09",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/09/volontery-shuryshkarskogo-rayona-poluchili-pravo-na-besplatnyy-proezd-v-avtobusakh.html",
+              "city": "Салехард",
+              "ic": 0.044
+            },
+            {
+              "title": "Андрей Швецов стал заслуженным журналистом Ямала в свой день рождения",
+              "date": "2026-12-07",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/07/andrey-shvecov-stal-zasluzhennym-zhurnalistom-yamala-v-svoy-den-rozhdeniya.html",
+              "city": "Салехард",
+              "ic": 0.042
+            },
+            {
+              "title": "Очень хорошая мотивация: Герой России Липовой - о новой выплате для бойцов СВО в ЯНАО",
+              "date": "2026-12-10",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/10/ochen-khoroshaya-motivaciya-geroy-rossii-lipovoy-o-novoy-vyplate-dlya-boycov-svo-v-yanao.html",
+              "city": "Салехард",
+              "ic": 0.045
+            },
+            {
+              "title": "Ямал вводит новую выплату на аренду жилья для учителей",
+              "date": "2026-12-09",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/09/yamal-vvodit-novuyu-vyplatu-na-arendu-zhilya-dlya-uchiteley.html",
+              "city": "Салехард",
+              "ic": 0.044
+            },
+            {
+              "title": "Эксперт назвал реалистичными дорожные планы в ЯНАО до 2035 года",
+              "date": "2026-12-11",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/11/ekspert-nazval-realistichnymi-dorozhnye-plany-v-yanao-do-2035-goda.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Ямал Ири зажег огни на главной новогодней елке в Лабытнанги",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/13/yamal-iri-zazheg-ogni-na-glavnoy-novogodney-elke-v-labytnangi.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Центральная аллея Ноябрьска превратилась в интерактивную зимнюю выставку",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/13/centralnaya-alleya-noyabrska-prevratilas-v-interaktivnuyu-zimnyuyu-vystavku.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Подготовка купели к Крещению началась на реке Седэяха в Новом Уренгое",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/13/podgotovka-kupeli-k-kreshheniyu-nachalas-na-reke-sedeyakha-v-novom-urengoe.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Елки в стиле СССР возвращают ямальцам детское ощущение праздника",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/13/elki-v-stile-sssr-vozvrashhayut-yamalcam-detskoe-oshhushhenie-prazdnika.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Жители Ноябрьска пожаловались на кидающих снежки подростков",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/13/zhiteli-noyabrska-pozhalovalis-na-kidayushhikh-snezhki-podrostkov.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Волейболисты ямальского \"Факела\" сыграют в гостях с МГТУ",
+              "date": "2026-12-13",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/sport/2026/12/13/voleybolisty-yamalskogo-fakela-sygrayut-v-gostyakh-s-mgtu.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Модернизация лицея в Салехарде завершена на 65%",
+              "date": "2026-12-11",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/11/modernizaciya-liceya-v-salekharde-zavershena-na-65.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Салехардцы начали сбор помощи для погорельцев с улицы Зои Космодемьянской",
+              "date": "2026-12-12",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/12/salekhardcy-nachali-sbor-pomoshhi-dlya-pogorelcev-s-ulicy-zoi-kosmodemyanskoy.html",
+              "city": "Салехард",
+              "ic": 0.045
+            },
+            {
+              "title": "Федеральный детский омбудсмен Мария Львова-Белова прилетела в Салехард",
+              "date": "2026-12-11",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/11/federalnyy-detskiy-ombudsmen-mariya-lvova-belova-priletela-v-salekhard.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Салехардец заблудился в лесу в 30-градусный мороз",
+              "date": "2026-12-11",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/incident/2026/12/11/salekhardec-zabludilsya-v-lesu-v-30-gradusnyy-moroz.html",
+              "city": "Салехард",
+              "ic": 0.046
+            },
+            {
+              "title": "Компенсацию аренды жилья для учителей распространят на весь Ямал",
+              "date": "2026-12-12",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/social/2026/12/12/kompensaciyu-arendy-zhilya-dlya-uchiteley-rasprostranyat-na-ves-yamal.html",
+              "city": "Салехард",
+              "ic": 0.045
+            },
+            {
+              "title": "Пожарные больше 13 часов тушили жилой дом в Салехарде",
+              "date": "2026-12-12",
+              "media": "Московский Комсомолец (mk-yamal.ru)",
+              "url": "https://www.mk-yamal.ru/photo/gallery/70583-1384868.html",
+              "city": "Салехард",
+              "ic": 0.045
+            },
+            {
+              "title": "Яркий старт декабрьского этапа \"Спортивного полюса\"",
+              "date": "2026-12-09",
+              "media": "ХК Авангард (hawk.ru)",
+              "url": "https://hawk.ru/news/61123/",
+              "city": "Омск",
+              "ic": 0.029
+            },
+            {
+              "title": "В ожидании старта: съемочная группа ОТВ готовится к прямой линии с президентом РФ",
+              "date": "2026-12-10",
+              "media": "ОТВ-Прим (otvprim.tv)",
+              "url": "https://otvprim.tv/news/ofitsialno/v_ozhidanii_starta_syemochnaya_gruppa_otv_gotovitsya_k_pryamoy_linii_s_prezidentom_rf/",
+              "city": "Владивосток",
+              "ic": 0.033
+            }
+          ]
+        },
+        {
+          "id": "sp",
+          "name": "Север-Пресс",
+          "icSeries": [
+            10.754,
+            8.318,
+            6.265,
+            8.736
+          ],
+          "latest": {
+            "articles": 390,
+            "citations": 785,
+            "ic": 8.736,
+            "prevIc": 6.265,
+            "icDeltaAbs": 2.471,
+            "icDeltaPct": 39.441341
+          },
+          "topByIc": [
+            {
+              "title": "Следователи в Новом Уренгое просят опознать мужчину, умершего 30 лет назад",
+              "date": "2026-12-09",
+              "url": "https://sever-press.ru/news/proisshestviya/sledovateli-v-novom-urengoe-prosjat-opoznat-muzhchinu-umershego-30-let-nazad/",
+              "citations": 18,
+              "ic": 1.499
+            },
+            {
+              "title": "Детский омбудсмен РФ ознакомилась с делами всех детей из учреждений на Ямале",
+              "date": "2026-12-11",
+              "url": "https://sever-press.ru/news/obschestvo/detskij-ombudsmen-rf-oznakomilas-s-delami-vseh-detej-iz-uchrezhdenij-na-jamale/",
+              "citations": 3,
+              "ic": 0.771
+            },
+            {
+              "title": "На Ямале вырастут жилищные выплаты для молодых семей из числа КМНС",
+              "date": "2026-12-09",
+              "url": "https://sever-press.ru/news/kmns/na-jamale-v-tri-raza-vyrastut-zhilischnye-vyplaty-dlja-korennyh-severjan/",
+              "citations": 3,
+              "ic": 0.765
+            },
+            {
+              "title": "\"Вторичка\" в ЯНАО: где жилье дорожает, а где можно выиграть на снижении цен",
+              "date": "2026-12-10",
+              "url": "https://sever-press.ru/narrative/zhilye/vtorichka-v-janao-gde-zhile-dorozhaet-a-gde-mozhno-vyigrat-na-snizhenii-tsen/",
+              "citations": 9,
+              "ic": 0.744
+            },
+            {
+              "title": "Где встретить Новый год на Ямале: 10 идей для незабываемого праздника",
+              "date": "2026-12-07",
+              "url": "https://sever-press.ru/narrative/obschestvo/gde-vstretit-novyj-god-na-jamale-10-idej-dlja-nezabyvaemogo-prazdnika/",
+              "citations": 7,
+              "ic": 0.705
+            },
+            {
+              "title": "Цех сырков потребует треть всего молока Тюменской области",
+              "date": "2026-12-12",
+              "url": "https://sever-press.ru/news/obschestvo/tseh-syrkov-potrebuet-tret-vsego-moloka-tjumenskoj-oblasti/",
+              "citations": 4,
+              "ic": 0.547
+            },
+            {
+              "title": "Свидание опаснее перестрелки: почему любовь в GTA VI так не понравилась мужчинам-геймерам",
+              "date": "2026-12-08",
+              "url": "https://sever-press.ru/narrative/obschestvo/svidanie-opasnee-perestrelki-pochemu-ljubov-v-gta-vi-tak-ne-ponravilas-muzhchinam-gejmeram/",
+              "citations": 2,
+              "ic": 0.409
+            },
+            {
+              "title": "\"Голубиная столовая\" у магазина: почему люди игнорируют запреты и чем это грозит",
+              "date": "2026-12-07",
+              "url": "https://sever-press.ru/narrative/obschestvo/golubinaja-stolovaja-u-magazina-pochemu-ljudi-ignorirujut-zaprety-i-chem-eto-grozit/",
+              "citations": 3,
+              "ic": 0.408
+            },
+            {
+              "title": "Госпожа селедка: три способа разделать рыбу, чтобы приготовить самые трендовые закуски",
+              "date": "2026-12-10",
+              "url": "https://sever-press.ru/narrative/obschestvo/gospozha-seledka-tri-sposoba-razdelat-rybu-chtoby-prigotovit-samye-trendovye-zakuski/",
+              "citations": 2,
+              "ic": 0.402
+            },
+            {
+              "title": "Ямал возглавил Урал по зарплатным предложениям",
+              "date": "2026-12-11",
+              "url": "https://sever-press.ru/news/ekonomika/jamal-vozglavil-ural-po-zarplatnym-predlozhenijam/",
+              "citations": 8,
+              "ic": 0.4
+            }
+          ],
+          "topByCitations": [
+            {
+              "title": "Следователи в Новом Уренгое просят опознать мужчину, умершего 30 лет назад",
+              "date": "2026-12-09",
+              "url": "https://sever-press.ru/news/proisshestviya/sledovateli-v-novom-urengoe-prosjat-opoznat-muzhchinu-umershego-30-let-nazad/",
+              "citations": 18,
+              "ic": 1.499
+            },
+            {
+              "title": "\"Вторичка\" в ЯНАО: где жилье дорожает, а где можно выиграть на снижении цен",
+              "date": "2026-12-10",
+              "url": "https://sever-press.ru/narrative/zhilye/vtorichka-v-janao-gde-zhile-dorozhaet-a-gde-mozhno-vyigrat-na-snizhenii-tsen/",
+              "citations": 9,
+              "ic": 0.744
+            },
+            {
+              "title": "Ямал возглавил Урал по зарплатным предложениям",
+              "date": "2026-12-11",
+              "url": "https://sever-press.ru/news/ekonomika/jamal-vozglavil-ural-po-zarplatnym-predlozhenijam/",
+              "citations": 8,
+              "ic": 0.4
+            },
+            {
+              "title": "Где встретить Новый год на Ямале: 10 идей для незабываемого праздника",
+              "date": "2026-12-07",
+              "url": "https://sever-press.ru/narrative/obschestvo/gde-vstretit-novyj-god-na-jamale-10-idej-dlja-nezabyvaemogo-prazdnika/",
+              "citations": 7,
+              "ic": 0.705
+            },
+            {
+              "title": "Молодежи в России хотят помочь бесплатно увидеть Крайний Север",
+              "date": "2026-12-11",
+              "url": "https://sever-press.ru/news/obschestvo/molodezhi-v-rossii-hotjat-pomoch-besplatno-uvidet-krajnij-sever/",
+              "citations": 7,
+              "ic": 0.189
+            },
+            {
+              "title": "Для жителей округа начали работу сайт и чат-бот программы \"Ямал 100\"",
+              "date": "2026-12-08",
+              "url": "https://sever-press.ru/news/obschestvo/dlja-zhitelej-okruga-nachali-rabotu-sajt-i-chat-bot-programmy-jamal-100/",
+              "citations": 7,
+              "ic": 0.007
+            },
+            {
+              "title": "Документалист \"Ямал-Медиа\" стал заслуженным журналистом округа",
+              "date": "2026-12-07",
+              "url": "https://sever-press.ru/news/obschestvo/dokumentalist-jamal-media-stal-zasluzhennym-zhurnalistom-okruga/",
+              "citations": 7,
+              "ic": 0.007
+            },
+            {
+              "title": "Жителям Салехарда разъяснили, где можно кормить птиц и не нарваться на штраф",
+              "date": "2026-12-08",
+              "url": "https://sever-press.ru/news/obschestvo/zhitelja-saleharda-razjasnili-gde-mozhno-kormit-ptits-i-ne-narvatsja-na-shtraf/",
+              "citations": 6,
+              "ic": 0.006
+            },
+            {
+              "title": "Коробка счастья: как правильно собрать сладкий подарок для ребенка на Новый год",
+              "date": "2026-12-07",
+              "url": "https://sever-press.ru/news/obschestvo/korobka-schastja-kak-na-jamale-sobrat-nedorogoj-sladkij-podarok-dlja-rebenka/",
+              "citations": 5,
+              "ic": 0.168
+            },
+            {
+              "title": "Дофаминовый декор к Новому году: как украсить дом и не устать от огней до праздника",
+              "date": "2026-12-04",
+              "url": "https://sever-press.ru/narrative/obschestvo/dofaminovyj-dekor-k-novomu-godu-kak-ukrasit-dom-i-ne-ustat-ot-ognej-do-prazdnika/",
+              "citations": 5,
+              "ic": 0.166
+            }
+          ],
+          "topCitingMedia": [
+            {
+              "title": "Львова-Белова обсудила на Ямале устройство в семьи детей из соцучреждений",
+              "date": "2026-12-11",
+              "media": "RT (russiatoday.ru)",
+              "url": "https://russiatoday.ru/russia/news/1722096-lvova-belova-yamal",
+              "city": "Москва",
+              "ic": 0.769
+            },
+            {
+              "title": "На Ямале выплату на жилье молодым семьям коренных северян увеличат на 1 млн рублей",
+              "date": "2026-12-09",
+              "media": "RT (russiatoday.ru)",
+              "url": "https://russiatoday.ru/russia/news/1720894-region-podderzhka-narody",
+              "city": "Москва",
+              "ic": 0.763
+            },
+            {
+              "title": "В Новом Уренгое устанавливают личность мужчины, умершего не менее 30 лет назад",
+              "date": "2026-12-09",
+              "media": "RT (russiatoday.ru)",
+              "url": "https://russiatoday.ru/russia/news/1720896-region-smert-rassledovanie",
+              "city": "Москва",
+              "ic": 0.763
+            },
+            {
+              "title": "Эксперт раскрыл уникальную особенность козьего молока",
+              "date": "2026-12-13",
+              "media": "Ura.ru (ura.news)",
+              "url": "https://ura.news/news/1053152579",
+              "city": "Екатеринбург",
+              "ic": 0.544
+            },
+            {
+              "title": "Россиянам предложили 10 способов встретить Новый год на Ямале",
+              "date": "2026-12-07",
+              "media": "РИАМО (riamo.ru)",
+              "url": "https://riamo.ru/news/turizm/rossijanam-predlozhili-10-sposobov-vstretit-novyj-god-na-jamale/",
+              "city": "Красногорск",
+              "ic": 0.406
+            },
+            {
+              "title": "Орнитолог объяснил, чем грозит кормление голубей у магазинов",
+              "date": "2026-12-07",
+              "media": "РИАМО (riamo.ru)",
+              "url": "https://riamo.ru/news/obschestvo/ornitolog-objasnil-chem-grozit-kormlenie-golubej-u-magazinov/",
+              "city": "Красногорск",
+              "ic": 0.406
+            },
+            {
+              "title": "Цены на вторичное жилье снизились в четырех городах Ямала",
+              "date": "2026-12-10",
+              "media": "РИАМО (riamo.ru)",
+              "url": "https://riamo.ru/news/nedvizhimost/tseny-na-vtorichnoe-zhile-snizilis-v-chetyreh-gorodah-jamala/",
+              "city": "Красногорск",
+              "ic": 0.401
+            },
+            {
+              "title": "Три способа помогут разделать сельдь для салатов и закусок",
+              "date": "2026-12-10",
+              "media": "РИАМО (riamo.ru)",
+              "url": "https://riamo.ru/news/obschestvo/tri-sposoba-pomogut-razdelat-seld-dlja-salatov-i-zakusok/",
+              "city": "Красногорск",
+              "ic": 0.401
+            },
+            {
+              "title": "Психолог объяснила, почему романтика в GTA VI возмутила часть мужчин",
+              "date": "2026-12-08",
+              "media": "РИАМО (riamo.ru)",
+              "url": "https://riamo.ru/news/obschestvo/psiholog-objasnila-pochemu-romantika-v-gta-vi-vozmutila-chast-muzhchin/",
+              "city": "Красногорск",
+              "ic": 0.408
+            },
+            {
+              "title": "В Новом Уренгое ищут сведения о мужчине, умершем не менее 30 лет назад",
+              "date": "2026-12-09",
+              "media": "Царьград (tsargrad.tv)",
+              "url": "https://tsargrad.tv/novost/v-novom-urengoe-ishhut-svedenija-o-muzhchine-umershem-ne-menee-30-let-nazad_1993075",
+              "city": "Москва",
+              "ic": 0.382
+            },
+            {
+              "title": "В Новом Уренгое ищут личность умершего не менее 30 лет назад мужчины",
+              "date": "2026-12-09",
+              "media": "Ридус (ridus.ru)",
+              "url": "https://www.ridus.ru/v-novom-urengoe-ishut-lichnost-umershego-ne-menee-30-let-nazad-muzhchiny-1009813.html",
+              "city": "Москва",
+              "ic": 0.339
+            },
+            {
+              "title": "На Ямале за неделю выявили 281 случай гриппа и почти 8 тысяч ОРВИ",
+              "date": "2026-12-08",
+              "media": "Общественная служба новостей (osnmedia.ru)",
+              "url": "https://www.osnmedia.ru/obshhestvo/na-yamale-za-nedelyu-vyyavili-281-sluchaj-grippa-i-pochti-8-tysyach-orvi/",
+              "city": "Москва",
+              "ic": 0.295
+            },
+            {
+              "title": "Север-Пресс: в Салехарде подняли цену квадратного метра на 2,24%",
+              "date": "2026-12-10",
+              "media": "Общественная служба новостей (osnmedia.ru)",
+              "url": "https://www.osnmedia.ru/ekonomika/sever-press-v-saleharde-podnyali-tsenu-kvadratnogo-metra-na-2-24/",
+              "city": "Москва",
+              "ic": 0.292
+            },
+            {
+              "title": "Жителям и гостям Ямала предложили программу празднования Нового года",
+              "date": "2026-12-07",
+              "media": "Общественная служба новостей (osnmedia.ru)",
+              "url": "https://www.osnmedia.ru/obshhestvo/zhitelyam-i-gostyam-yamala-predlozhili-programmu-prazdnovaniya-novogo-goda/",
+              "city": "Москва",
+              "ic": 0.294
+            },
+            {
+              "title": "Эксперты сравнили зарплатные предложения Южного Урала с регионами УрФО",
+              "date": "2026-12-11",
+              "media": "ИА Башинформ",
+              "url": "https://www.bashinform.ru/news/social/2026-12-11/eksperty-sravnili-zarplatnye-predlozheniya-yuzhnogo-urala-s-regionami-urfo-4674047",
+              "city": "Уфа",
+              "ic": 0.229
+            },
+            {
+              "title": "Молодежи в России предложили оплатить поездки на Крайний Север по аналогу Пушкинской карты",
+              "date": "2026-12-11",
+              "media": "NewsLab.ru",
+              "url": "https://newslab.ru/news/1449230",
+              "city": "Красноярск",
+              "ic": 0.183
+            },
+            {
+              "title": "Как сделать дофаминовый декор к Новому году и не устать от огней раньше времени",
+              "date": "2026-12-07",
+              "media": "Первое областное (1obl.ru)",
+              "url": "https://www.1obl.ru/news/o-lyudyakh/kak-sdelat-dofaminovyy-dekor-k-novomu-godu-i-ne-ustat-ot-ogney-ranshe-vremeni/",
+              "city": "Челябинск",
+              "ic": 0.162
+            },
+            {
+              "title": "Какой сладкий новогодний подарок не навредит ребенку: изучаем состав",
+              "date": "2026-12-08",
+              "media": "Первое областное (1obl.ru)",
+              "url": "https://www.1obl.ru/news/o-lyudyakh/kakoy-sladkiy-novogodniy-podarok-ne-navredit-rebenku-izuchaem-sostav/",
+              "city": "Челябинск",
+              "ic": 0.164
+            },
+            {
+              "title": "Эксперты сравнили зарплатные предложения Южного Урала с другими регионами УрФО",
+              "date": "2026-12-11",
+              "media": "Первое областное (1obl.ru)",
+              "url": "https://www.1obl.ru/news/o-lyudyakh/eksperty-sravnili-zarplatnye-predlozheniya-yuzhnogo-urala-s-drugimi-regionami-urfo/",
+              "city": "Челябинск",
+              "ic": 0.165
+            },
+            {
+              "title": "Какая лопата победит снег: выбираем инвентарь для уборки на Южном Урале",
+              "date": "2026-12-11",
+              "media": "Первое областное (1obl.ru)",
+              "url": "https://www.1obl.ru/news/o-lyudyakh/kakaya-lopata-pobedit-sneg-vybiraem-inventar-dlya-uborki-na-yuzhnom-urale/",
+              "city": "Челябинск",
+              "ic": 0.165
+            },
+            {
+              "title": "На Ямале женщина умерла от потери крови после воспитательных мер родного брата",
+              "date": "2026-12-10",
+              "media": "Вслух.ru (vsluh.ru)",
+              "url": "https://vsluh.ru/novosti/proisshestviya/na-yamale-zhenshchina-umerla-ot-poteri-krovi-posle-vospitatelnykh-mer-rodnogo-brata_432518/",
+              "city": "Тюмень",
+              "ic": 0.153
+            }
+          ]
+        },
+        {
+          "id": "ks",
+          "name": "Красный Север",
+          "icSeries": [
+            0.177,
+            0.141,
+            2.381,
+            0.375
+          ],
+          "latest": {
+            "articles": 98,
+            "citations": 68,
+            "ic": 0.375,
+            "prevIc": 2.381,
+            "icDeltaAbs": -2.006,
+            "icDeltaPct": -84.250315
+          },
+          "topByIc": [
+            {
+              "title": "Аномальный мороз на Ямале оставил дома учеников младших классов",
+              "date": "2026-12-07",
+              "url": "https://ks-yanao.ru/news/obschestvo/anomalnyj-moroz-na-jamale-ostavil-doma-uchenikov-mladshih-klassov",
+              "citations": 2,
+              "ic": 0.309
+            },
+            {
+              "title": "Четверо юных музыкантов получили звание \"Новые имена Ямала\"",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/kultura/chetvero-junyh-muzykantov-poluchili-zvanie-novye-imena-jamala",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Школьники 13 населенных пунктов Ямала остались дома из-за мороза",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/shkolniki-13-naselennyh-punktov-jamala-ostalis-doma-iz-za-moroza",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Ямальцам добавили авиарейсы на востребованном маршруте",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/jamaltsam-dobavili-aviarejsy-na-vostrebovannom-marshrute-v-novogodnie-prazdniki",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Погода на Ямале 9 декабря: где ждать ветер 20 м/с и метель",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/pogoda-na-jamale-9-dekabrja-gde-zhdat-veter-20-ms-i-metel",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Названы трассы Ямала, на которые вышли стада оленей",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/voditeljam-nazvali-trassy-jamala-gde-mozhno-vstretit-stada-olenej",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "На Ямале 439 пациентов вернулись домой благодаря санавиации",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/na-jamale-439-severjan-vernulis-domoj-blagodarja-sanaviatsii",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Ямал Ири и его помощники устроят в Салехарде \"Волшебство по-ямальски\"",
+              "date": "2026-12-11",
+              "url": "https://ks-yanao.ru/news/obschestvo/jamal-iri-i-ego-pomoschniki-ustrojat-v-saleharde-volshebstvo-po-jamalski",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Артюхов выделил важные цели для Ямала по итогам прямой линии Путина",
+              "date": "2026-12-11",
+              "url": "https://ks-yanao.ru/news/obschestvo/artjuhov-vydelil-vazhnye-tseli-dlja-jamala-po-itogam-prjamoj-linii-putina",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "АК \"Ямал\" открыла продажу билетов на прямые рейсы на лето 2027 года",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/ak-jamal-otkryla-prodazhu-biletov-na-prjamye-rejsy-na-leto-2027-goda",
+              "citations": 3,
+              "ic": 0.003
+            }
+          ],
+          "topByCitations": [
+            {
+              "title": "Четверо юных музыкантов получили звание \"Новые имена Ямала\"",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/kultura/chetvero-junyh-muzykantov-poluchili-zvanie-novye-imena-jamala",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Школьники 13 населенных пунктов Ямала остались дома из-за мороза",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/shkolniki-13-naselennyh-punktov-jamala-ostalis-doma-iz-za-moroza",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Ямальцам добавили авиарейсы на востребованном маршруте",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/jamaltsam-dobavili-aviarejsy-na-vostrebovannom-marshrute-v-novogodnie-prazdniki",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Погода на Ямале 9 декабря: где ждать ветер 20 м/с и метель",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/pogoda-na-jamale-9-dekabrja-gde-zhdat-veter-20-ms-i-metel",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Названы трассы Ямала, на которые вышли стада оленей",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/voditeljam-nazvali-trassy-jamala-gde-mozhno-vstretit-stada-olenej",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "На Ямале 439 пациентов вернулись домой благодаря санавиации",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/na-jamale-439-severjan-vernulis-domoj-blagodarja-sanaviatsii",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Ямал Ири и его помощники устроят в Салехарде \"Волшебство по-ямальски\"",
+              "date": "2026-12-11",
+              "url": "https://ks-yanao.ru/news/obschestvo/jamal-iri-i-ego-pomoschniki-ustrojat-v-saleharde-volshebstvo-po-jamalski",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "Артюхов выделил важные цели для Ямала по итогам прямой линии Путина",
+              "date": "2026-12-11",
+              "url": "https://ks-yanao.ru/news/obschestvo/artjuhov-vydelil-vazhnye-tseli-dlja-jamala-po-itogam-prjamoj-linii-putina",
+              "citations": 4,
+              "ic": 0.004
+            },
+            {
+              "title": "АК \"Ямал\" открыла продажу билетов на прямые рейсы на лето 2027 года",
+              "date": "2026-12-09",
+              "url": "https://ks-yanao.ru/news/obschestvo/ak-jamal-otkryla-prodazhu-biletov-na-prjamye-rejsy-na-leto-2027-goda",
+              "citations": 3,
+              "ic": 0.003
+            },
+            {
+              "title": "Новый вокзал в Пуровске принял более 120 тысяч пассажиров",
+              "date": "2026-12-08",
+              "url": "https://ks-yanao.ru/news/obschestvo/novyj-vokzal-v-purovske-prinjal-bolee-120-tysjach-passazhirov",
+              "citations": 3,
+              "ic": 0.003
+            }
+          ],
+          "topCitingMedia": [
+            {
+              "title": "Ямальскую деревню, которую хотел возродить Харючи, ликвидируют",
+              "date": "2026-12-07",
+              "media": "Ura.ru (ura.news)",
+              "url": "https://ura.news/news/1053150588",
+              "city": "Екатеринбург",
+              "ic": 0.539
+            },
+            {
+              "title": "На Ямале из-за 30-градусного мороза отменили занятия для младшеклассников",
+              "date": "2026-12-07",
+              "media": "RuNews24 (runews24.ru)",
+              "url": "https://runews24.ru/salekhard/07/12/2026/na-yamale-iz-za-30-gradusnogo-moroza-otmenili-zanyatiya-dlya-mladsheklassnikov",
+              "city": "Москва",
+              "ic": 0.308
+            },
+            {
+              "title": "Синие горы",
+              "date": "2026-12-09",
+              "media": "Красный север.ru",
+              "url": "http://krassever.ru/article/siniye-gory",
+              "city": "Вологда",
+              "ic": 0.016
+            },
+            {
+              "title": "О вакантной должности",
+              "date": "2026-12-07",
+              "media": "Управление Судебного департамента в Ямало-Ненецком авт. округе (usd.ynao.sudrf.ru)",
+              "url": "https://usd.ynao.sudrf.ru/modules.php?name=press_dep&op=1&did=291",
+              "city": "Салехард",
+              "ic": 0.001
+            },
+            {
+              "title": "Край земли, ставший центром мира: невероятный рывок Ямала за 96 лет",
+              "date": "2026-12-10",
+              "media": "Новости Ямала (yamal-news.net)",
+              "url": "https://yamal-news.net/society/2026/12/10/545227.html",
+              "city": "Яр-Сале",
+              "ic": 0.001
+            },
+            {
+              "title": "Край земли, ставший центром мира: невероятный рывок Ямала за 96 лет",
+              "date": "2026-12-10",
+              "media": "Seldon.News (myseldon.com/ru)",
+              "url": "https://myseldon.com/ru/news/index/354913931",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "СФР: на Ямале участникам СВО доступно более 30 мер поддержки",
+              "date": "2026-12-10",
+              "media": "БезФормата Муравленко (muravlenko.bezformata.com)",
+              "url": "https://salehard.bezformata.com/listnews/sfr-na-yamale/166773342/",
+              "city": "Муравленко",
+              "ic": 0.001
+            },
+            {
+              "title": "СФР: на Ямале участникам СВО доступно более 30 мер поддержки",
+              "date": "2026-12-10",
+              "media": "Красный Север (s30255703447.mirtesen.ru)",
+              "url": "https://s30255703447.mirtesen.ru/blog/43977301316",
+              "city": "Новый Уренгой",
+              "ic": 0.001
+            },
+            {
+              "title": "На Ямале из-за 30-градусного мороза отменили занятия для младшеклассников",
+              "date": "2026-12-07",
+              "media": "Seldon.News (myseldon.com/ru)",
+              "url": "https://myseldon.com/ru/news/index/354762787",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "На Ямале ликвидируют деревню Тибей-Сале, где нет прописанных жителей",
+              "date": "2026-12-07",
+              "media": "СМИ2 (smi2.ru)",
+              "url": "https://smi2.ru/article/193405133",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "Живой поток на асфальте: как водителям и оленеводам безопасно поделить дороги Ямала",
+              "date": "2026-12-07",
+              "media": "Новости Ямала (yamal-news.net)",
+              "url": "https://yamal-news.net/society/2026/12/07/543951.html",
+              "city": "Яр-Сале",
+              "ic": 0.001
+            },
+            {
+              "title": "Живой поток на асфальте: как водителям и оленеводам безопасно поделить дороги Ямала",
+              "date": "2026-12-07",
+              "media": "Seldon.News (myseldon.com/ru)",
+              "url": "https://myseldon.com/ru/news/index/354770237",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "Мужчина с головой филина из загадочного клада: чем еще известна ямальская деревня-призрак Тибей-Сале",
+              "date": "2026-12-07",
+              "media": "Новости Ямала (yamal-news.net)",
+              "url": "https://yamal-news.net/society/2026/12/07/544055.html",
+              "city": "Яр-Сале",
+              "ic": 0.001
+            },
+            {
+              "title": "Ямальскую деревню, которую хотел возродить Харючи, ликвидируют",
+              "date": "2026-12-07",
+              "media": "Seldon.News (myseldon.com/ru)",
+              "url": "https://myseldon.com/ru/news/index/354783183",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "Мужчина с головой филина из загадочного клада: чем еще известна ямальская деревня-призрак Тибей-Сале",
+              "date": "2026-12-07",
+              "media": "Seldon.News (myseldon.com/ru)",
+              "url": "https://myseldon.com/ru/news/index/354784158",
+              "city": "Москва",
+              "ic": 0.001
+            },
+            {
+              "title": "Снег, изморозь и до ?38: прогноз погоды на Ямале на 7 декабря",
+              "date": "2026-12-07",
+              "media": "Новости Ямала (yamal-news.net)",
+              "url": "https://yamal-news.net/society/2026/12/07/543824.html",
+              "city": "Яр-Сале",
+              "ic": 0.001
+            },
+            {
+              "title": "Снег, изморозь и до −38: прогноз погоды на Ямале на 7 декабря",
+              "date": "2026-12-07",
+              "media": "БезФормата Тарко-Сале (tarko-sale.bezformata.com)",
+              "url": "https://salehard.bezformata.com/listnews/pogodi-na-yamale/166638598/",
+              "city": "Тарко-Сале",
               "ic": 0.001
             }
           ]
